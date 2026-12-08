@@ -17,10 +17,30 @@
         th {
             background-color: #f4f4f4;
         }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .repo-link {
+            background-color: #0366d6;
+            color: white;
+            padding: 8px 16px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .repo-link:hover {
+            background-color: #0256c7;
+        }
     </style>
 </head>
 <body>
-    <h1>ONC Seismic Instrument Status</h1>
+    <div class="header-container">
+        <h1>ONC Seismic Instrument Status</h1>
+        <a href="https://github.com/OceanNetworksCanada/Seismic-instrument-status" class="repo-link">View on GitHub</a>
+    </div>
     <table>
         <thead>
             <tr>
