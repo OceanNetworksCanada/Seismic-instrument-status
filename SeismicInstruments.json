@@ -17,34 +17,21 @@
         },
         "deviceId":24061,
         "annotation":{
-            "annotationId":3813920,
+            "annotationId":9925620,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":26579,
-            "depth":-20.0,
-            "endDate":"2017-05-19T18:38:39.000Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":22915,
+            "startDate":"2022-03-10T20:10:40.555Z",
+            "endDate":"2022-03-10T20:10:40.555Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":26579,
-            "modifiedDate":"2017-05-19T18:38:39.000Z",
-            "modifyByName":"production developer",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"production developer",
+            "modifiedBy":22915,
+            "modifiedDate":"2022-03-10T20:10:40.555Z",
+            "modifyByName":"Seann Wagner",
             "published":true,
             "resourceId":24061,
             "resourceName":"Nanometrics Titan SMA (S\/N 000619) (24061)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2017-05-19T18:38:39.000Z"
+            "resourceTypeName":"Device"
         }
     },
     "1":{
@@ -53,8 +40,8 @@
         "deviceCode":"NANOMETRICSTITANEA000646",
         "begin":"2024-06-13T02:53:07.000Z",
         "end":null,
-        "lat":48.314627,
-        "lon":-126.058106,
+        "lat":48.314654,
+        "lon":-126.058199,
         "depth":897.0,
         "heading":0.0,
         "citation":{
@@ -65,34 +52,21 @@
         },
         "deviceId":24074,
         "annotation":{
-            "annotationId":4981420,
+            "annotationId":20470400,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 34",
-            "createdBy":19424,
-            "depth":392.0,
-            "endDate":"2018-07-01T00:29:46.784Z",
+            "annotationSummary":"SYS-20585 (Start Command)",
+            "createdBy":9690,
+            "startDate":"2026-10-07T18:30:05.221Z",
+            "endDate":"2026-10-07T18:30:05.221Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 34"
-            ],
-            "lat":48.42656667,
-            "lon":-126.17456,
-            "modifiedBy":19424,
-            "modifiedDate":"2018-07-01T00:29:46.784Z",
-            "modifyByName":"John Dorocicz",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"John Dorocicz",
+            "modifiedBy":9690,
+            "modifiedDate":"2026-10-07T18:30:05.221Z",
+            "modifyByName":"Duncan Hogg",
             "published":true,
             "resourceId":24074,
             "resourceName":"Nanometrics TitanEA (S\/N 000646) (24074)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-07-01T00:29:46.784Z"
+            "resourceTypeName":"Device"
         }
     },
     "2":{
@@ -113,34 +87,21 @@
         },
         "deviceId":24154,
         "annotation":{
-            "annotationId":4881280,
+            "annotationId":20242900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2018-05-16T20:15:58.620Z",
+            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
+            "createdBy":15223,
+            "startDate":"2026-08-18T18:00:00.239Z",
+            "endDate":"2026-08-19T01:00:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2018-05-16T20:15:58.620Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":15223,
+            "modifiedDate":"2026-08-20T23:50:23.031Z",
+            "modifyByName":"Dilumie Abeysirigunawardena",
             "published":true,
-            "resourceId":24154,
-            "resourceName":"RBRconcerto Tilt Meter ACC.BPR 63056 (24154)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-05-16T20:15:58.620Z"
+            "resourceId":10000,
+            "resourceName":"Neptune Root Node (10000)",
+            "resourceTypeId":1000,
+            "resourceTypeName":"Device Data"
         }
     },
     "3":{
@@ -161,34 +122,21 @@
         },
         "deviceId":24064,
         "annotation":{
-            "annotationId":3822790,
+            "annotationId":15451900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2017-05-24T16:34:34.000Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":114360,
+            "startDate":"2024-11-01T22:33:16.882Z",
+            "endDate":"2024-11-01T22:33:16.882Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2017-05-24T16:34:34.000Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":114360,
+            "modifiedDate":"2024-11-01T22:33:16.882Z",
+            "modifyByName":"Patrick Frisby",
             "published":true,
             "resourceId":24064,
             "resourceName":"Nanometrics Titan SMA (S\/N 000637) (24064)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2017-05-24T16:34:34.000Z"
+            "resourceTypeName":"Device"
         }
     },
     "4":{
@@ -204,36 +152,21 @@
         "citation":null,
         "deviceId":74380,
         "annotation":{
-            "annotationId":11325440,
+            "annotationId":20477900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Commissioning | Endeavor Main Field String replacement Sensor1  - DATA-6280",
+            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
             "createdBy":48400,
-            "depth":2190.0,
-            "endDate":"2024-02-14T00:00:00.000Z",
+            "startDate":"2026-10-19T17:04:00.444Z",
+            "endDate":"2026-10-19T17:15:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                6
-            ],
-            "formFieldValues":[
-                "Commissioning",
-                "Endeavor Main Field String replacement Sensor1  - DATA-6280"
-            ],
-            "lat":47.9495599,
-            "lon":-129.0986907,
             "modifiedBy":48400,
-            "modifiedDate":"2024-02-14T22:55:57.352Z",
+            "modifiedDate":"2026-10-19T22:01:15.799Z",
             "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
             "published":true,
             "resourceId":74380,
             "resourceName":"Maris Seismometer TR1371 (74380)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2023-07-08T19:36:32.352Z"
+            "resourceTypeName":"Device"
         }
     },
     "5":{
@@ -254,34 +187,21 @@
         },
         "deviceId":24433,
         "annotation":{
-            "annotationId":4965840,
+            "annotationId":20242900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 34",
-            "createdBy":19424,
-            "depth":2656.0,
-            "endDate":"2018-06-24T14:05:08.724Z",
+            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
+            "createdBy":15223,
+            "startDate":"2026-08-18T18:00:00.239Z",
+            "endDate":"2026-08-19T01:00:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 34"
-            ],
-            "lat":47.756762,
-            "lon":-127.73193,
-            "modifiedBy":19424,
-            "modifiedDate":"2018-06-24T14:05:08.724Z",
-            "modifyByName":"John Dorocicz",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"John Dorocicz",
+            "modifiedBy":15223,
+            "modifiedDate":"2026-08-20T23:50:23.031Z",
+            "modifyByName":"Dilumie Abeysirigunawardena",
             "published":true,
-            "resourceId":24433,
-            "resourceName":"Nanometrics TitanEA (S\/N 000788) (24433)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-06-24T14:05:08.724Z"
+            "resourceId":10000,
+            "resourceName":"Neptune Root Node (10000)",
+            "resourceTypeId":1000,
+            "resourceTypeName":"Device Data"
         }
     },
     "6":{
@@ -302,34 +222,21 @@
         },
         "deviceId":24155,
         "annotation":{
-            "annotationId":5195290,
+            "annotationId":20242900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 34",
-            "createdBy":2726,
-            "depth":2656.0,
-            "endDate":"2018-09-25T21:31:24.931Z",
+            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
+            "createdBy":15223,
+            "startDate":"2026-08-18T18:00:00.239Z",
+            "endDate":"2026-08-19T01:00:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 34"
-            ],
-            "lat":47.756717,
-            "lon":-127.731602,
-            "modifiedBy":2726,
-            "modifiedDate":"2018-09-25T21:31:24.931Z",
-            "modifyByName":"Reyna Jenkyns",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Reyna Jenkyns",
+            "modifiedBy":15223,
+            "modifiedDate":"2026-08-20T23:50:23.031Z",
+            "modifyByName":"Dilumie Abeysirigunawardena",
             "published":true,
-            "resourceId":24155,
-            "resourceName":"RBRconcerto Tilt Meter ACC.BPR 63057 (24155)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-09-25T21:31:24.931Z"
+            "resourceId":10000,
+            "resourceName":"Neptune Root Node (10000)",
+            "resourceTypeId":1000,
+            "resourceTypeName":"Device Data"
         }
     },
     "7":{
@@ -392,34 +299,21 @@
         },
         "deviceId":24411,
         "annotation":{
-            "annotationId":4719660,
+            "annotationId":9926070,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 41",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-174.0,
-            "endDate":"2018-03-24T05:07:14.106Z",
+            "startDate":"2022-03-10T21:41:00.442Z",
+            "endDate":"2022-03-10T21:41:00.442Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 41"
-            ],
-            "lat":48.82032,
-            "lon":-124.1309,
             "modifiedBy":22915,
-            "modifiedDate":"2018-03-24T05:07:14.106Z",
+            "modifiedDate":"2022-03-10T21:41:00.442Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":24411,
             "resourceName":"Nanometrics Titan (S\/N 000943) (24411)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-03-24T05:07:14.106Z"
+            "resourceTypeName":"Device"
         }
     },
     "11":{
@@ -440,34 +334,21 @@
         },
         "deviceId":24063,
         "annotation":{
-            "annotationId":4719780,
+            "annotationId":15625900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 46",
+            "annotationSummary":", (Start Command)",
             "createdBy":22915,
-            "depth":-20.0,
-            "endDate":"2018-03-24T05:29:49.908Z",
+            "startDate":"2024-12-23T20:30:50.077Z",
+            "endDate":"2024-12-23T20:30:50.077Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 46"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
             "modifiedBy":22915,
-            "modifiedDate":"2018-03-24T05:29:49.908Z",
+            "modifiedDate":"2024-12-23T20:30:50.077Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":24063,
             "resourceName":"Nanometrics Titan SMA (S\/N 000636) (24063)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-03-24T05:29:49.908Z"
+            "resourceTypeName":"Device"
         }
     },
     "12":{
@@ -488,34 +369,21 @@
         },
         "deviceId":24432,
         "annotation":{
-            "annotationId":5039830,
+            "annotationId":20527900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 34",
-            "createdBy":2580,
-            "depth":-20.0,
-            "endDate":"2018-07-29T21:32:09.469Z",
+            "annotationSummary":"Data Gap | JB-08 lost comms (OPE-1273)",
+            "createdBy":48400,
+            "startDate":"2026-11-22T16:21:00.908Z",
+            "endDate":"2026-11-22T17:03:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 34"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2580,
-            "modifiedDate":"2018-07-29T21:32:09.469Z",
-            "modifyByName":"Martin Hofmann",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Martin Hofmann",
+            "modifiedBy":48400,
+            "modifiedDate":"2026-11-23T16:59:21.085Z",
+            "modifyByName":"Angela Schlesinger",
             "published":true,
-            "resourceId":24432,
-            "resourceName":"Nanometrics TitanEA (S\/N 000787) (24432)",
+            "resourceId":10110,
+            "resourceName":"OceanWorks Junction Box JB-08 (10110)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-07-29T21:32:09.469Z"
+            "resourceTypeName":"Device"
         }
     },
     "13":{
@@ -531,36 +399,21 @@
         "citation":null,
         "deviceId":39380,
         "annotation":{
-            "annotationId":8270710,
+            "annotationId":20478000,
             "annotationSource":"DMAS",
-            "annotationSummary":"Commissioning | DATA-5097 for ENEF",
+            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
             "createdBy":48400,
-            "depth":2323.0,
-            "endDate":"2021-11-17T00:00:00.000Z",
+            "startDate":"2026-10-19T17:04:00.758Z",
+            "endDate":"2026-10-19T17:15:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                6
-            ],
-            "formFieldValues":[
-                "Commissioning",
-                "DATA-5097 for ENEF"
-            ],
-            "lat":47.95841094,
-            "lon":-129.03548385,
             "modifiedBy":48400,
-            "modifiedDate":"2021-11-17T22:19:08.661Z",
+            "modifiedDate":"2026-10-19T22:01:57.050Z",
             "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
             "published":true,
             "resourceId":39380,
             "resourceName":"Maris Seismometer TR1302 (0516) (39380)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2021-09-01T00:00:00.000Z"
+            "resourceTypeName":"Device"
         }
     },
     "14":{
@@ -576,34 +429,21 @@
         "citation":null,
         "deviceId":93062,
         "annotation":{
-            "annotationId":20333800,
+            "annotationId":20478100,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 6",
-            "createdBy":110080,
-            "depth":-20.0,
-            "endDate":"2026-08-27T18:59:01.658Z",
+            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
+            "createdBy":48400,
+            "startDate":"2026-10-19T17:04:00.000Z",
+            "endDate":"2026-10-19T17:15:01.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 6"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":110080,
-            "modifiedDate":"2026-08-27T18:59:01.658Z",
-            "modifyByName":"Sullivan Mair",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Sullivan Mair",
+            "modifiedBy":48400,
+            "modifiedDate":"2026-10-19T22:02:31.787Z",
+            "modifyByName":"Angela Schlesinger",
             "published":true,
             "resourceId":93062,
             "resourceName":"Nanometrics Ocean Bottom Seismometer T360-01 SN 015378 (93062)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2026-08-27T18:59:01.658Z"
+            "resourceTypeName":"Device"
         }
     },
     "15":{
@@ -624,34 +464,21 @@
         },
         "deviceId":24310,
         "annotation":{
-            "annotationId":5241340,
+            "annotationId":11838110,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 27",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-5.0,
-            "endDate":"2018-10-09T22:50:54.149Z",
+            "startDate":"2024-01-24T23:59:19.124Z",
+            "endDate":"2024-01-24T23:59:19.124Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 27"
-            ],
-            "lat":49.19781,
-            "lon":-123.11988,
             "modifiedBy":22915,
-            "modifiedDate":"2018-10-09T22:50:54.149Z",
+            "modifiedDate":"2024-01-24T23:59:19.124Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":24310,
             "resourceName":"Nanometrics Titan SMA (S\/N 000834) (24310)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-10-09T22:50:54.149Z"
+            "resourceTypeName":"Device"
         }
     },
     "16":{
@@ -672,34 +499,21 @@
         },
         "deviceId":66940,
         "annotation":{
-            "annotationId":9831140,
+            "annotationId":19257500,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2022-01-10T17:57:23.359Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2026-01-26T22:59:53.922Z",
+            "endDate":"2026-01-26T22:59:53.922Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2022-01-10T17:57:23.359Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":47560,
+            "modifiedDate":"2026-01-26T22:59:53.922Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":66940,
             "resourceName":"Nanometrics Titan SMA (S\/N 001571) (66940)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2022-01-10T17:57:23.359Z"
+            "resourceTypeName":"Device"
         }
     },
     "17":{
@@ -720,34 +534,21 @@
         },
         "deviceId":68500,
         "annotation":{
-            "annotationId":10656550,
+            "annotationId":19211000,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 55",
-            "createdBy":22915,
-            "depth":-5.0,
-            "endDate":"2023-01-12T18:13:27.628Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-11T19:59:09.524Z",
+            "endDate":"2025-12-11T19:59:09.524Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 55"
-            ],
-            "lat":48.420143,
-            "lon":-124.045709,
-            "modifiedBy":22915,
-            "modifiedDate":"2023-01-12T18:13:27.628Z",
-            "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-11T19:59:09.524Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":68500,
             "resourceName":"Nanometrics Titan SMA (S\/N 001702) (68500)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2023-01-12T18:13:27.628Z"
+            "resourceTypeName":"Device"
         }
     },
     "18":{
@@ -768,34 +569,21 @@
         },
         "deviceId":11157,
         "annotation":{
-            "annotationId":139730,
+            "annotationId":20485700,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2427,
-            "depth":-20.0,
-            "endDate":"2013-06-01T22:51:40.000Z",
+            "annotationSummary":"Data Quality | Noise on seismometer - maybe critter",
+            "createdBy":48400,
+            "startDate":"2026-10-30T00:00:00.982Z",
+            "endDate":"2026-11-01T00:00:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2427,
-            "modifiedDate":"2013-06-01T22:51:40.000Z",
-            "modifyByName":"Daisy Contributor",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Daisy Contributor",
+            "modifiedBy":48400,
+            "modifiedDate":"2026-11-02T17:38:51.140Z",
+            "modifyByName":"Angela Schlesinger",
             "published":true,
             "resourceId":11157,
             "resourceName":"Geosense Short Period Seismometer 116 (11157)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2013-06-01T22:51:40.000Z"
+            "resourceTypeName":"Device"
         }
     },
     "19":{
@@ -808,39 +596,29 @@
         "lon":-129.108121,
         "depth":2276.0,
         "heading":88.0,
-        "citation":null,
+        "citation":{
+            "citation":"Ocean Networks Canada Society. 2023. Mothra Broadband Seismometer Deployed 2023-06-29. Ocean Networks Canada Society. https:\/\/doi.org\/10.34943\/d6c8480a-0ab1-4737-8a75-edaa58d1cccd.",
+            "doi":"10.34943\/d6c8480a-0ab1-4737-8a75-edaa58d1cccd",
+            "landingPageUrl":"https:\/\/doi.org\/10.34943\/d6c8480a-0ab1-4737-8a75-edaa58d1cccd",
+            "queryPid":null
+        },
         "deviceId":74400,
         "annotation":{
-            "annotationId":11595110,
+            "annotationId":20477800,
             "annotationSource":"DMAS",
-            "annotationSummary":"Commissioning | DATA-6244 (Mothra)",
+            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
             "createdBy":48400,
-            "depth":2276.0,
-            "endDate":"2023-10-12T00:00:00.000Z",
+            "startDate":"2026-10-19T17:04:00.331Z",
+            "endDate":"2026-10-19T17:15:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                6
-            ],
-            "formFieldValues":[
-                "Commissioning",
-                "DATA-6244 (Mothra)"
-            ],
-            "lat":47.92402315,
-            "lon":-129.10812117,
             "modifiedBy":48400,
-            "modifiedDate":"2023-10-12T20:29:25.551Z",
+            "modifiedDate":"2026-10-19T21:59:25.979Z",
             "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
             "published":true,
             "resourceId":74400,
             "resourceName":"Guralp Orcus Broadband Seismometer SN T310920 (74400)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2023-07-19T20:26:35.135Z"
+            "resourceTypeName":"Device"
         }
     },
     "20":{
@@ -861,34 +639,21 @@
         },
         "deviceId":66820,
         "annotation":{
-            "annotationId":9908860,
+            "annotationId":20487900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 117",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2022-02-28T21:31:23.038Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":114360,
+            "startDate":"2026-11-04T18:20:09.435Z",
+            "endDate":"2026-11-04T18:20:09.435Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 117"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2022-02-28T21:31:23.038Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":114360,
+            "modifiedDate":"2026-11-04T18:20:09.435Z",
+            "modifyByName":"Patrick Frisby",
             "published":true,
             "resourceId":66820,
             "resourceName":"Nanometrics Titan SMA (S\/N 001567) (66820)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2022-02-28T21:31:23.038Z"
+            "resourceTypeName":"Device"
         }
     },
     "21":{
@@ -909,34 +674,21 @@
         },
         "deviceId":29599,
         "annotation":{
-            "annotationId":5453190,
+            "annotationId":5920180,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 49",
+            "annotationSummary":"SYS-12348 (Start Command)",
             "createdBy":22915,
-            "depth":-1310.0,
-            "endDate":"2018-12-11T19:02:09.366Z",
+            "startDate":"2019-07-05T23:32:29.033Z",
+            "endDate":"2019-07-05T23:32:29.033Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 49"
-            ],
-            "lat":48.99973,
-            "lon":-124.69705,
             "modifiedBy":22915,
-            "modifiedDate":"2018-12-11T19:02:09.366Z",
+            "modifiedDate":"2019-07-05T23:32:29.033Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":29599,
             "resourceName":"Nanometrics Titan (S\/N 001110) (29599)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-12-11T19:02:09.366Z"
+            "resourceTypeName":"Device"
         }
     },
     "22":{
@@ -957,36 +709,21 @@
         },
         "deviceId":24309,
         "annotation":{
-            "annotationId":15689200,
+            "annotationId":19214600,
             "annotationSource":"DMAS",
-            "annotationSummary":"Commissioning | DATA-7138 (Aspen Grove)",
-            "createdBy":48400,
-            "depth":-20.0,
-            "endDate":null,
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-12T17:54:58.919Z",
+            "endDate":"2025-12-12T17:54:58.919Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                6
-            ],
-            "formFieldValues":[
-                "Commissioning",
-                "DATA-7138 (Aspen Grove)"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":48400,
-            "modifiedDate":"2025-02-25T00:49:45.733Z",
-            "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-12T17:54:58.919Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":24309,
             "resourceName":"Nanometrics Titan SMA (S\/N 000819) (24309)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2024-12-18T00:00:05.952Z"
+            "resourceTypeName":"Device"
         }
     },
     "23":{
@@ -999,41 +736,29 @@
         "lon":-127.758102,
         "depth":2656.0,
         "heading":360.0,
-        "citation":null,
+        "citation":{
+            "citation":"Ocean Networks Canada Society. 2025. ODP 1026 Broadband Seismometer Deployed 2023-07-12. Ocean Networks Canada Society. https:\/\/doi.org\/10.34943\/cdf50fd7-c7bf-45fb-a5e7-8f94bed5262c.",
+            "doi":"10.34943\/cdf50fd7-c7bf-45fb-a5e7-8f94bed5262c",
+            "landingPageUrl":"https:\/\/doi.org\/10.34943\/cdf50fd7-c7bf-45fb-a5e7-8f94bed5262c",
+            "queryPid":null
+        },
         "deviceId":80732,
         "annotation":{
-            "annotationId":11789750,
+            "annotationId":20485900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Data Quality | Lots of gaps and noise on all three hig-rate velocity channels. Instrument cannot be reset as connections to JB ar weak (INSTR-2397) | high",
+            "annotationSummary":"Data Gap | Comms down - OPE-1264",
             "createdBy":48400,
-            "depth":2656.0,
+            "startDate":"2026-10-31T01:31:00.053Z",
+            "endDate":"2026-10-31T02:00:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                123,
-                126
-            ],
-            "formFieldValues":[
-                "Data Quality",
-                "Lots of gaps and noise on all three hig-rate velocity channels. Instrument cannot be reset as connections to JB ar weak (INSTR-2397)",
-                "high"
-            ],
-            "lat":47.76258,
-            "lon":-127.758102,
             "modifiedBy":48400,
-            "modifiedDate":"2023-12-21T17:51:30.629Z",
+            "modifiedDate":"2026-11-02T17:46:09.908Z",
             "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
             "published":true,
-            "resourceId":80732,
-            "resourceName":"Guralp Orcus Broadband Seismometer SN T311164 (80732)",
+            "resourceId":10513,
+            "resourceName":"OceanWorks Junction Box JB-13 (10513)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2023-12-14T14:00:00.000Z",
-            "endDate":null
+            "resourceTypeName":"Device"
         }
     },
     "24":{
@@ -1054,34 +779,21 @@
         },
         "deviceId":22057,
         "annotation":{
-            "annotationId":178599,
+            "annotationId":20502700,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 1",
-            "createdBy":22915,
-            "depth":1256.0,
-            "endDate":"2014-09-17T18:49:35.000Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":88490,
+            "startDate":"2026-11-10T21:04:31.906Z",
+            "endDate":"2026-11-10T21:04:31.906Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 1"
-            ],
-            "lat":48.6705366667,
-            "lon":-126.8487666667,
-            "modifiedBy":22915,
-            "modifiedDate":"2014-09-17T18:49:35.000Z",
-            "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
+            "modifiedBy":88490,
+            "modifiedDate":"2026-11-10T21:04:31.906Z",
+            "modifyByName":"Richard Burdick",
             "published":true,
-            "resourceId":22057,
-            "resourceName":"Guralp CMG-IT Broadband Seismometer 2217 (22057)",
+            "resourceId":24076,
+            "resourceName":"OceanWorks Junction Box JB-19 (24076)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2014-09-17T18:49:35.000Z"
+            "resourceTypeName":"Device"
         }
     },
     "25":{
@@ -1102,34 +814,21 @@
         },
         "deviceId":24075,
         "annotation":{
-            "annotationId":3867020,
+            "annotationId":20502900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 34",
-            "createdBy":19424,
-            "depth":1259.0,
-            "endDate":"2017-06-19T20:58:31.000Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":88490,
+            "startDate":"2026-11-10T21:04:48.828Z",
+            "endDate":"2026-11-10T21:04:48.828Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 34"
-            ],
-            "lat":48.67047314,
-            "lon":-126.84770139,
-            "modifiedBy":19424,
-            "modifiedDate":"2017-06-19T20:58:31.000Z",
-            "modifyByName":"John Dorocicz",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"John Dorocicz",
+            "modifiedBy":88490,
+            "modifiedDate":"2026-11-10T21:04:48.828Z",
+            "modifyByName":"Richard Burdick",
             "published":true,
             "resourceId":24075,
             "resourceName":"Nanometrics TitanEA (S\/N 000647) (24075)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2017-06-19T20:58:31.000Z"
+            "resourceTypeName":"Device"
         }
     },
     "26":{
@@ -1150,34 +849,21 @@
         },
         "deviceId":24150,
         "annotation":{
-            "annotationId":4980400,
+            "annotationId":20503800,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 34",
-            "createdBy":43665,
-            "depth":1259.0,
-            "endDate":"2018-06-30T14:40:58.370Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":88490,
+            "startDate":"2026-11-10T21:22:25.591Z",
+            "endDate":"2026-11-10T21:22:25.591Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 34"
-            ],
-            "lat":48.67086956,
-            "lon":-126.84814131,
-            "modifiedBy":43665,
-            "modifiedDate":"2018-06-30T14:40:58.370Z",
-            "modifyByName":"Casey Robb",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Casey Robb",
+            "modifiedBy":88490,
+            "modifiedDate":"2026-11-10T21:22:25.591Z",
+            "modifyByName":"Richard Burdick",
             "published":true,
             "resourceId":24150,
             "resourceName":"RBRconcerto Tilt Meter ACC.BPR 63055 (24150)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-06-30T14:40:58.370Z"
+            "resourceTypeName":"Device"
         }
     },
     "27":{
@@ -1202,32 +888,17 @@
             "annotationSource":"DMAS",
             "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
             "createdBy":48400,
-            "depth":396.0,
+            "startDate":"2026-10-19T17:04:00.247Z",
             "endDate":"2026-10-19T17:15:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                6
-            ],
-            "formFieldValues":[
-                "Data Gap",
-                "DDS work on the seismic instruments - data gaps due to shutdowns"
-            ],
-            "lat":48.4275333333,
-            "lon":-126.1751816667,
             "modifiedBy":48400,
             "modifiedDate":"2026-10-19T22:03:46.270Z",
             "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
             "published":true,
             "resourceId":13117,
             "resourceName":"Guralp CMG-IT Broadband Seismometer 2218 (13117)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2026-10-19T17:04:00.247Z"
+            "resourceTypeName":"Device"
         }
     },
     "28":{
@@ -1248,36 +919,21 @@
         },
         "deviceId":23454,
         "annotation":{
-            "annotationId":10354430,
+            "annotationId":20396500,
             "annotationSource":"DMAS",
-            "annotationSummary":"Commissioning | DATA-5704",
-            "createdBy":110440,
-            "depth":394.0,
-            "endDate":null,
+            "annotationSummary":"Set JVM Id to 1",
+            "createdBy":88490,
+            "startDate":"2026-08-31T21:26:09.331Z",
+            "endDate":"2026-08-31T21:26:09.331Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                6
-            ],
-            "formFieldValues":[
-                "Commissioning",
-                "DATA-5704"
-            ],
-            "lat":48.42657478,
-            "lon":-126.17465246,
-            "modifiedBy":110440,
-            "modifiedDate":"2022-08-17T02:45:37.147Z",
-            "modifyByName":"Alireza Babaeimahani",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Alireza Babaeimahani",
+            "modifiedBy":88490,
+            "modifiedDate":"2026-08-31T21:26:09.331Z",
+            "modifyByName":"Richard Burdick",
             "published":true,
             "resourceId":23454,
             "resourceName":"Nanometrics TitanEA (S\/N 000145) (23454)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2022-08-17T02:44:38.023Z"
+            "resourceTypeName":"Device"
         }
     },
     "29":{
@@ -1298,34 +954,21 @@
         },
         "deviceId":16001,
         "annotation":{
-            "annotationId":19662700,
+            "annotationId":20478500,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 19",
-            "createdBy":88490,
-            "depth":2158.0,
-            "endDate":"2026-04-18T01:14:53.262Z",
+            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
+            "createdBy":48400,
+            "startDate":"2026-10-19T17:04:00.899Z",
+            "endDate":"2026-10-19T17:15:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 19"
-            ],
-            "lat":47.9736383,
-            "lon":-129.08191812,
-            "modifiedBy":88490,
-            "modifiedDate":"2026-04-18T01:14:53.262Z",
-            "modifyByName":"Richard Burdick",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Richard Burdick",
+            "modifiedBy":48400,
+            "modifiedDate":"2026-10-19T22:04:40.151Z",
+            "modifyByName":"Angela Schlesinger",
             "published":true,
             "resourceId":16001,
             "resourceName":"Geosense Short Period Seismometer 117 (16001)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2026-04-18T01:14:53.262Z"
+            "resourceTypeName":"Device"
         }
     },
     "30":{
@@ -1346,34 +989,21 @@
         },
         "deviceId":29659,
         "annotation":{
-            "annotationId":5370410,
+            "annotationId":5920220,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 63",
+            "annotationSummary":"SYS-12348 (Start Command)",
             "createdBy":22915,
-            "depth":-1296.0,
-            "endDate":"2018-12-10T22:30:46.562Z",
+            "startDate":"2019-07-05T23:34:25.947Z",
+            "endDate":"2019-07-05T23:34:25.947Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 63"
-            ],
-            "lat":50.40301,
-            "lon":-126.0559,
             "modifiedBy":22915,
-            "modifiedDate":"2018-12-10T22:30:46.562Z",
+            "modifiedDate":"2019-07-05T23:34:25.947Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":29659,
             "resourceName":"Nanometrics Titan (S\/N 1113) (29659)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-12-10T22:30:46.562Z"
+            "resourceTypeName":"Device"
         }
     },
     "31":{
@@ -1394,34 +1024,21 @@
         },
         "deviceId":68440,
         "annotation":{
-            "annotationId":10164780,
+            "annotationId":15415400,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 117",
-            "createdBy":85260,
-            "depth":-20.0,
-            "endDate":"2022-07-11T22:27:42.341Z",
+            "annotationSummary":"Set Log Level Command to INFO",
+            "createdBy":22915,
+            "startDate":"2024-10-21T19:18:09.569Z",
+            "endDate":"2024-10-21T19:18:09.569Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 117"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":85260,
-            "modifiedDate":"2022-07-11T22:27:42.341Z",
-            "modifyByName":"Yingsong_Admin Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong_Admin Zheng",
+            "modifiedBy":22915,
+            "modifiedDate":"2024-10-21T19:18:09.569Z",
+            "modifyByName":"Seann Wagner",
             "published":true,
             "resourceId":68440,
             "resourceName":"Nanometrics Titan SMA (S\/N 001682) (68440)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2022-07-11T22:27:42.341Z"
+            "resourceTypeName":"Device"
         }
     },
     "32":{
@@ -1512,34 +1129,21 @@
         },
         "deviceId":24324,
         "annotation":{
-            "annotationId":5356610,
+            "annotationId":19718000,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":26579,
-            "depth":-20.0,
-            "endDate":"2018-12-03T19:13:50.508Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":110080,
+            "startDate":"2026-05-20T18:26:38.273Z",
+            "endDate":"2026-05-20T18:26:38.273Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":26579,
-            "modifiedDate":"2018-12-03T19:13:50.508Z",
-            "modifyByName":"production developer",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"production developer",
+            "modifiedBy":110080,
+            "modifiedDate":"2026-05-20T18:26:38.273Z",
+            "modifyByName":"Sullivan Mair",
             "published":true,
             "resourceId":24324,
             "resourceName":"Nanometrics Titan SMA (S\/N 00353) (24324)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-12-03T19:13:50.508Z"
+            "resourceTypeName":"Device"
         }
     },
     "38":{
@@ -1560,34 +1164,21 @@
         },
         "deviceId":24067,
         "annotation":{
-            "annotationId":4719680,
+            "annotationId":9927410,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 45",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-20.0,
-            "endDate":"2018-03-24T05:07:34.789Z",
+            "startDate":"2022-03-11T17:13:58.552Z",
+            "endDate":"2022-03-11T17:13:58.552Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 45"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
             "modifiedBy":22915,
-            "modifiedDate":"2018-03-24T05:07:34.789Z",
+            "modifiedDate":"2022-03-11T17:13:58.552Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":24067,
             "resourceName":"Nanometrics Titan SMA (S\/N 000640) (24067)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-03-24T05:07:34.789Z"
+            "resourceTypeName":"Device"
         }
     },
     "39":{
@@ -1608,38 +1199,21 @@
         },
         "deviceId":24059,
         "annotation":{
-            "annotationId":19276700,
+            "annotationId":20487400,
             "annotationSource":"DMAS",
-            "annotationSummary":"Compromised | Site offline | high",
-            "createdBy":48400,
-            "depth":-149.0,
-            "endDate":null,
+            "annotationSummary":". (Start Command)",
+            "createdBy":114360,
+            "startDate":"2026-11-03T21:51:14.813Z",
+            "endDate":"2026-11-03T21:51:14.813Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                123,
-                126
-            ],
-            "formFieldValues":[
-                "Compromised",
-                "Site offline",
-                "high"
-            ],
-            "lat":50.70615,
-            "lon":-127.514717,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-02-10T18:06:16.110Z",
-            "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
+            "modifiedBy":114360,
+            "modifiedDate":"2026-11-03T21:51:14.813Z",
+            "modifyByName":"Patrick Frisby",
             "published":true,
             "resourceId":24059,
             "resourceName":"Nanometrics Titan SMA (S\/N 000617) (24059)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2025-12-13T11:00:00.286Z"
+            "resourceTypeName":"Device"
         }
     },
     "40":{
@@ -1660,34 +1234,21 @@
         },
         "deviceId":23650,
         "annotation":{
-            "annotationId":2559870,
+            "annotationId":20242900,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 19",
-            "createdBy":2726,
-            "depth":-20.0,
-            "endDate":"2017-01-14T01:11:00.000Z",
+            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
+            "createdBy":15223,
+            "startDate":"2026-08-18T18:00:00.239Z",
+            "endDate":"2026-08-19T01:00:00.000Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 19"
-            ],
-            "lat":49.218886,
-            "lon":-124.811812,
-            "modifiedBy":2726,
-            "modifiedDate":"2017-01-14T01:11:00.000Z",
-            "modifyByName":"Reyna Jenkyns",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Reyna Jenkyns",
+            "modifiedBy":15223,
+            "modifiedDate":"2026-08-20T23:50:23.031Z",
+            "modifyByName":"Dilumie Abeysirigunawardena",
             "published":true,
-            "resourceId":23650,
-            "resourceName":"Nanometrics TitanEA (S\/N 000131) (23650)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2017-01-14T01:11:00.000Z"
+            "resourceId":10000,
+            "resourceName":"Neptune Root Node (10000)",
+            "resourceTypeId":1000,
+            "resourceTypeName":"Device Data"
         }
     },
     "41":{
@@ -1708,34 +1269,21 @@
         },
         "deviceId":66920,
         "annotation":{
-            "annotationId":9965180,
+            "annotationId":19649100,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 119",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-20.0,
-            "endDate":"2022-04-07T16:12:26.401Z",
+            "startDate":"2026-04-16T16:54:49.283Z",
+            "endDate":"2026-04-16T16:54:49.283Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 119"
-            ],
-            "lat":49.218886,
-            "lon":-124.811812,
             "modifiedBy":22915,
-            "modifiedDate":"2022-04-07T16:12:26.401Z",
+            "modifiedDate":"2026-04-16T16:54:49.283Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":66920,
             "resourceName":"Nanometrics Titan SMA (S\/N 001570) (66920)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2022-04-07T16:12:26.401Z"
+            "resourceTypeName":"Device"
         }
     },
     "42":{
@@ -1756,34 +1304,21 @@
         },
         "deviceId":68460,
         "annotation":{
-            "annotationId":15596700,
+            "annotationId":19212400,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 123",
-            "createdBy":22915,
-            "depth":-16.0,
-            "endDate":"2024-12-04T21:39:50.644Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-11T20:32:35.319Z",
+            "endDate":"2025-12-11T20:32:35.319Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 123"
-            ],
-            "lat":48.5565291,
-            "lon":-124.39959355,
-            "modifiedBy":22915,
-            "modifiedDate":"2024-12-04T21:39:50.644Z",
-            "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-11T20:32:35.319Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":68460,
             "resourceName":"Nanometrics Titan SMA (S\/N 001683) (68460)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2024-12-04T21:39:50.644Z"
+            "resourceTypeName":"Device"
         }
     },
     "43":{
@@ -1804,34 +1339,21 @@
         },
         "deviceId":24318,
         "annotation":{
-            "annotationId":4821050,
+            "annotationId":9927840,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 46",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-92.0,
-            "endDate":"2018-04-09T20:31:08.795Z",
+            "startDate":"2022-03-11T18:15:11.606Z",
+            "endDate":"2022-03-11T18:15:11.606Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 46"
-            ],
-            "lat":49.25632,
-            "lon":-124.8611,
             "modifiedBy":22915,
-            "modifiedDate":"2018-04-09T20:31:08.795Z",
+            "modifiedDate":"2022-03-11T18:15:11.606Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":24318,
             "resourceName":"Nanometrics Titan SMA (S\/N 000845) (24318)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-04-09T20:31:08.795Z"
+            "resourceTypeName":"Device"
         }
     },
     "44":{
@@ -1852,34 +1374,21 @@
         },
         "deviceId":24412,
         "annotation":{
-            "annotationId":4821150,
+            "annotationId":9929800,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 43",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-185.0,
-            "endDate":"2018-04-09T20:47:52.792Z",
+            "startDate":"2022-03-12T01:14:20.700Z",
+            "endDate":"2022-03-12T01:14:20.700Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 43"
-            ],
-            "lat":48.54423,
-            "lon":-124.41304,
             "modifiedBy":22915,
-            "modifiedDate":"2018-04-09T20:47:52.792Z",
+            "modifiedDate":"2022-03-12T01:14:20.700Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":24412,
             "resourceName":"Nanometrics Titan (S\/N 000969) (24412)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-04-09T20:47:52.792Z"
+            "resourceTypeName":"Device"
         }
     },
     "45":{
@@ -1900,34 +1409,21 @@
         },
         "deviceId":67000,
         "annotation":{
-            "annotationId":8233710,
+            "annotationId":20181600,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2021-11-04T17:07:16.603Z",
+            "annotationSummary":".\n\n (Start Command)",
+            "createdBy":22915,
+            "startDate":"2026-08-04T19:51:09.825Z",
+            "endDate":"2026-08-04T19:51:09.825Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2021-11-04T17:07:16.603Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":22915,
+            "modifiedDate":"2026-08-04T19:51:09.825Z",
+            "modifyByName":"Seann Wagner",
             "published":true,
             "resourceId":67000,
             "resourceName":"Nanometrics Titan SMA (S\/N 001573) (67000)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2021-11-04T17:07:16.603Z"
+            "resourceTypeName":"Device"
         }
     },
     "46":{
@@ -1948,34 +1444,21 @@
         },
         "deviceId":24311,
         "annotation":{
-            "annotationId":5252050,
+            "annotationId":10456810,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2018-10-18T21:59:25.675Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":22915,
+            "startDate":"2022-10-03T18:11:21.839Z",
+            "endDate":"2022-10-03T18:11:21.839Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2018-10-18T21:59:25.675Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":22915,
+            "modifiedDate":"2022-10-03T18:11:21.839Z",
+            "modifyByName":"Seann Wagner",
             "published":true,
             "resourceId":24311,
             "resourceName":"Nanometrics Titan SMA (S\/N 000836) (24311)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-10-18T21:59:25.675Z"
+            "resourceTypeName":"Device"
         }
     },
     "47":{
@@ -1996,37 +1479,54 @@
         },
         "deviceId":66900,
         "annotation":{
-            "annotationId":8244720,
+            "annotationId":19212600,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2021-11-08T20:31:53.760Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-11T20:35:16.422Z",
+            "endDate":"2025-12-11T20:35:16.422Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2021-11-08T20:31:53.760Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-11T20:35:16.422Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":66900,
             "resourceName":"Nanometrics Titan SMA (S\/N 001569) (66900)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2021-11-08T20:31:53.760Z"
+            "resourceTypeName":"Device"
         }
     },
     "48":{
+        "locationCode":"SC",
+        "deviceCategoryCode":"BBS",
+        "deviceCode":"SDSSMARTCABLE4BD77",
+        "begin":"2025-08-30T01:52:07.000Z",
+        "end":null,
+        "lat":47.756506,
+        "lon":-127.73156,
+        "depth":2663.0,
+        "heading":0.0,
+        "citation":null,
+        "deviceId":89742,
+        "annotation":{
+            "annotationId":20474000,
+            "annotationSource":"DMAS",
+            "annotationSummary":"Set JVM Id to 1",
+            "createdBy":110080,
+            "startDate":"2026-10-14T16:39:35.996Z",
+            "endDate":"2026-10-14T16:39:35.996Z",
+            "flagged":false,
+            "modifiedBy":110080,
+            "modifiedDate":"2026-10-14T16:39:35.996Z",
+            "modifyByName":"Sullivan Mair",
+            "published":true,
+            "resourceId":89742,
+            "resourceName":"Subsea Data Systems SMART Cable Sensor System 4BD77 (89742)",
+            "resourceTypeId":2,
+            "resourceTypeName":"Device"
+        }
+    },
+    "49":{
         "locationCode":"SHPB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN001117",
@@ -2044,37 +1544,24 @@
         },
         "deviceId":33039,
         "annotation":{
-            "annotationId":5816030,
+            "annotationId":15668500,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 88",
+            "annotationSummary":"b (Start Command)",
             "createdBy":22915,
-            "depth":-26.0,
-            "endDate":"2019-06-19T19:56:54.399Z",
+            "startDate":"2025-02-06T07:19:38.211Z",
+            "endDate":"2025-02-06T07:19:38.211Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 88"
-            ],
-            "lat":49.3476,
-            "lon":-126.25979,
             "modifiedBy":22915,
-            "modifiedDate":"2019-06-19T19:56:54.399Z",
+            "modifiedDate":"2025-02-06T07:19:38.211Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
-            "resourceId":33039,
-            "resourceName":"Nanometrics Titan (S\/N 001117) (33039)",
+            "resourceId":33079,
+            "resourceName":"Earthquake Early Warning System Aggregator 43 (33079)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2019-06-19T19:56:54.399Z"
+            "resourceTypeName":"Device"
         }
     },
-    "49":{
+    "50":{
         "locationCode":"SNCH",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001704",
@@ -2092,37 +1579,24 @@
         },
         "deviceId":68540,
         "annotation":{
-            "annotationId":10443930,
+            "annotationId":19212800,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 122",
-            "createdBy":22915,
-            "depth":-20.0,
-            "endDate":"2022-09-27T15:59:59.524Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-11T20:37:38.773Z",
+            "endDate":"2025-12-11T20:37:38.773Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 122"
-            ],
-            "lat":48.468465,
-            "lon":-123.296153,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-09-27T15:59:59.524Z",
-            "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-11T20:37:38.773Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":68540,
             "resourceName":"Nanometrics Titan SMA (S\/N 001704) (68540)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2022-09-27T15:59:59.524Z"
+            "resourceTypeName":"Device"
         }
     },
-    "50":{
+    "51":{
         "locationCode":"STRA",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000840",
@@ -2140,37 +1614,24 @@
         },
         "deviceId":24313,
         "annotation":{
-            "annotationId":5250890,
+            "annotationId":9928390,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 66",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-513.0,
-            "endDate":"2018-10-17T21:14:40.582Z",
+            "startDate":"2022-03-11T19:31:01.782Z",
+            "endDate":"2022-03-11T19:31:01.782Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 66"
-            ],
-            "lat":49.90003,
-            "lon":-125.64718,
             "modifiedBy":22915,
-            "modifiedDate":"2018-10-17T21:14:40.582Z",
+            "modifiedDate":"2022-03-11T19:31:01.782Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":24313,
             "resourceName":"Nanometrics Titan SMA (S\/N 000840) (24313)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-10-17T21:14:40.582Z"
+            "resourceTypeName":"Device"
         }
     },
-    "51":{
+    "52":{
         "locationCode":"SYMB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN000895",
@@ -2188,37 +1649,24 @@
         },
         "deviceId":30539,
         "annotation":{
-            "annotationId":5871700,
+            "annotationId":9928860,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 78",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-945.0,
-            "endDate":"2019-06-27T01:08:08.136Z",
+            "startDate":"2022-03-11T22:16:42.667Z",
+            "endDate":"2022-03-11T22:16:42.667Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 78"
-            ],
-            "lat":48.55929,
-            "lon":-123.79893,
             "modifiedBy":22915,
-            "modifiedDate":"2019-06-27T01:08:08.136Z",
+            "modifiedDate":"2022-03-11T22:16:42.667Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
             "resourceId":30539,
             "resourceName":"Nanometrics Titan (S\/N 000895) (30539)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2019-06-27T01:08:08.136Z"
+            "resourceTypeName":"Device"
         }
     },
-    "52":{
+    "53":{
         "locationCode":"TAHB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN001097",
@@ -2236,37 +1684,24 @@
         },
         "deviceId":32779,
         "annotation":{
-            "annotationId":7249740,
+            "annotationId":15289500,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 86",
+            "annotationSummary":". (Start Command)",
             "createdBy":22915,
-            "depth":-465.0,
-            "endDate":"2021-02-03T23:42:07.522Z",
+            "startDate":"2024-08-22T17:55:16.002Z",
+            "endDate":"2024-08-22T17:55:16.002Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 86"
-            ],
-            "lat":49.8925,
-            "lon":-126.677,
             "modifiedBy":22915,
-            "modifiedDate":"2021-02-03T23:42:07.522Z",
+            "modifiedDate":"2024-08-22T17:55:16.002Z",
             "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
             "published":true,
-            "resourceId":32779,
-            "resourceName":"Nanometrics Titan (S\/N 001097) (32779)",
+            "resourceId":32699,
+            "resourceName":"Earthquake Early Warning System Aggregator 42 (32699)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2021-02-03T23:42:07.522Z"
+            "resourceTypeName":"Device"
         }
     },
-    "53":{
+    "54":{
         "locationCode":"TAYR",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001672",
@@ -2284,37 +1719,24 @@
         },
         "deviceId":66860,
         "annotation":{
-            "annotationId":8229310,
+            "annotationId":9929690,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2021-11-02T19:06:46.886Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":22915,
+            "startDate":"2022-03-12T00:08:24.033Z",
+            "endDate":"2022-03-12T00:08:24.033Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2021-11-02T19:06:46.886Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":22915,
+            "modifiedDate":"2022-03-12T00:08:24.033Z",
+            "modifyByName":"Seann Wagner",
             "published":true,
             "resourceId":66860,
             "resourceName":"Nanometrics Titan SMA (S\/N 001672) (66860)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2021-11-02T19:06:46.886Z"
+            "resourceTypeName":"Device"
         }
     },
-    "54":{
+    "55":{
         "locationCode":"TELC",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001544",
@@ -2332,37 +1754,24 @@
         },
         "deviceId":66800,
         "annotation":{
-            "annotationId":8244810,
+            "annotationId":19211600,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2021-11-08T20:40:57.279Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-11T20:12:56.927Z",
+            "endDate":"2025-12-11T20:12:56.927Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2021-11-08T20:40:57.279Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-11T20:12:56.927Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":66800,
             "resourceName":"Nanometrics Titan SMA (S\/N 001544) (66800)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2021-11-08T20:40:57.279Z"
+            "resourceTypeName":"Device"
         }
     },
-    "55":{
+    "56":{
         "locationCode":"UCLU",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000643",
@@ -2380,37 +1789,24 @@
         },
         "deviceId":24070,
         "annotation":{
-            "annotationId":4828170,
+            "annotationId":19211800,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 45",
-            "createdBy":22915,
-            "depth":-8.0,
-            "endDate":"2018-04-13T20:16:08.951Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-11T20:19:37.974Z",
+            "endDate":"2025-12-11T20:19:37.974Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 45"
-            ],
-            "lat":48.92457,
-            "lon":-125.54198,
-            "modifiedBy":22915,
-            "modifiedDate":"2018-04-13T20:16:08.951Z",
-            "modifyByName":"Seann Wagner",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Seann Wagner",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-11T20:19:37.974Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":24070,
             "resourceName":"Nanometrics Titan SMA (S\/N 000643) (24070)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-04-13T20:16:08.951Z"
+            "resourceTypeName":"Device"
         }
     },
-    "56":{
+    "57":{
         "locationCode":"VICP",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000839",
@@ -2428,41 +1824,24 @@
         },
         "deviceId":24312,
         "annotation":{
-            "annotationId":19276500,
+            "annotationId":18094100,
             "annotationSource":"DMAS",
-            "annotationSummary":"Compromised | Site offline | high",
-            "createdBy":48400,
-            "depth":-1572.0,
+            "annotationSummary":". (Start Command)",
+            "createdBy":22915,
+            "startDate":"2025-09-18T22:03:34.788Z",
+            "endDate":"2025-09-18T22:03:34.788Z",
             "flagged":false,
-            "formFieldIds":[
-                5,
-                123,
-                126
-            ],
-            "formFieldValues":[
-                "Compromised",
-                "Site offline",
-                "high"
-            ],
-            "lat":50.00632,
-            "lon":-126.10854,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-02-10T18:02:06.205Z",
-            "modifyByName":"Angela Schlesinger",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Angela Schlesinger",
+            "modifiedBy":22915,
+            "modifiedDate":"2025-09-18T22:03:34.788Z",
+            "modifyByName":"Seann Wagner",
             "published":true,
             "resourceId":24312,
             "resourceName":"Nanometrics Titan SMA (S\/N 000839) (24312)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2024-11-19T00:00:00.097Z",
-            "endDate":null
+            "resourceTypeName":"Device"
         }
     },
-    "57":{
+    "58":{
         "locationCode":"WINH",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001572",
@@ -2480,37 +1859,24 @@
         },
         "deviceId":66960,
         "annotation":{
-            "annotationId":9986400,
+            "annotationId":19211400,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 117",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2022-04-21T20:55:50.542Z",
+            "annotationSummary":"SYS-19589 (Start Command)",
+            "createdBy":47560,
+            "startDate":"2025-12-11T20:04:56.921Z",
+            "endDate":"2025-12-11T20:04:56.921Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 117"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2022-04-21T20:55:50.542Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":47560,
+            "modifiedDate":"2025-12-11T20:04:56.921Z",
+            "modifyByName":"Erkan Ersan",
             "published":true,
             "resourceId":66960,
             "resourceName":"Nanometrics Titan SMA (S\/N 001572) (66960)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2022-04-21T20:55:50.542Z"
+            "resourceTypeName":"Device"
         }
     },
-    "58":{
+    "59":{
         "locationCode":"WOSB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001677",
@@ -2528,37 +1894,24 @@
         },
         "deviceId":68380,
         "annotation":{
-            "annotationId":19602600,
+            "annotationId":19717800,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 132",
+            "annotationSummary":". (Start Command)",
             "createdBy":110080,
-            "depth":-157.0,
-            "endDate":"2026-04-01T03:51:19.693Z",
+            "startDate":"2026-05-20T18:24:01.303Z",
+            "endDate":"2026-05-20T18:24:01.303Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 132"
-            ],
-            "lat":50.213376,
-            "lon":-126.602131,
             "modifiedBy":110080,
-            "modifiedDate":"2026-04-01T03:51:19.693Z",
+            "modifiedDate":"2026-05-20T18:24:01.303Z",
             "modifyByName":"Sullivan Mair",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Sullivan Mair",
             "published":true,
             "resourceId":68380,
             "resourceName":"Nanometrics Titan SMA (S\/N 001677) (68380)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2026-04-01T03:51:19.693Z"
+            "resourceTypeName":"Device"
         }
     },
-    "59":{
+    "60":{
         "locationCode":"YWPT",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001701",
@@ -2576,37 +1929,24 @@
         },
         "deviceId":68480,
         "annotation":{
-            "annotationId":8213150,
+            "annotationId":19218800,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2021-10-27T15:59:55.291Z",
+            "annotationSummary":". (Start Command)",
+            "createdBy":22915,
+            "startDate":"2025-12-16T17:59:34.850Z",
+            "endDate":"2025-12-16T17:59:34.850Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2021-10-27T15:59:55.291Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":22915,
+            "modifiedDate":"2025-12-16T17:59:34.850Z",
+            "modifyByName":"Seann Wagner",
             "published":true,
             "resourceId":68480,
             "resourceName":"Nanometrics Titan SMA (S\/N 001701) (68480)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2021-10-27T15:59:55.291Z"
+            "resourceTypeName":"Device"
         }
     },
-    "60":{
+    "61":{
         "locationCode":"ZEBA.W3",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000843",
@@ -2624,34 +1964,21 @@
         },
         "deviceId":24316,
         "annotation":{
-            "annotationId":5273090,
+            "annotationId":20488700,
             "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 18",
-            "createdBy":2424,
-            "depth":-20.0,
-            "endDate":"2018-10-30T16:43:34.050Z",
+            "annotationSummary":"Set JVM Id to 72",
+            "createdBy":88490,
+            "startDate":"2026-11-04T21:15:13.492Z",
+            "endDate":"2026-11-04T21:15:13.492Z",
             "flagged":false,
-            "formFieldIds":[
-                4
-            ],
-            "formFieldValues":[
-                "Set JVM Id to 18"
-            ],
-            "lat":48.6494983333,
-            "lon":-123.4454733333,
-            "modifiedBy":2424,
-            "modifiedDate":"2018-10-30T16:43:34.050Z",
-            "modifyByName":"Yingsong Zheng",
-            "orderedFormFieldValues":[
-
-            ],
-            "ownerName":"Yingsong Zheng",
+            "modifiedBy":88490,
+            "modifiedDate":"2026-11-04T21:15:13.492Z",
+            "modifyByName":"Richard Burdick",
             "published":true,
-            "resourceId":24316,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000843) (24316)",
+            "resourceId":29099,
+            "resourceName":"Earthquake Early Warning System Aggregator 31 (29099)",
             "resourceTypeId":2,
-            "resourceTypeName":"Device",
-            "startDate":"2018-10-30T16:43:34.050Z"
+            "resourceTypeName":"Device"
         }
     }
 }
