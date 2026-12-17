@@ -30,7 +30,10 @@
 | depth | depth (m) of deployed instrument|
 | heading| azimuth of instrument relative to Geographic North |
 | citation | ONC citation | 
-| annotation| ONC annotation for instrument|
+| status | Overall status: `green`, `yellow`, `red`, or `ended` |
+| notes | Open annotations with `level`, `label`, `text`, and `start` |
+| annotationUrl | Link to the instrument annotations in ONC |
+| annotation| Compatibility summary for the highest-priority open annotation|
 | annotation ID| |
 | annotationSource| DMAS: ONC database entry |
 | annotationSummary |"Data Quality"; "Commissioning": instrument data in validatioon phase after a deployment; "Compromised": instrument data quality affected; "Data Gap" ; ".start": ONC instrument driver was started; ".stop": ONC instrument driver was stopped  |
