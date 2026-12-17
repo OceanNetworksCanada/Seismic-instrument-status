@@ -2,6 +2,7 @@
 QueryDeployments2.ipynb
 create_html.py
 templates/template.html
+device_status.py
 .vscode
 .env
 

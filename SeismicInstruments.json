@@ -3,7 +3,7 @@
         "locationCode":"AL2H",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000619",
-        "begin":"2017-05-25T00:00:00.000Z",
+        "begin":"2017-05-25",
         "end":null,
         "lat":48.38981,
         "lon":-123.48739,
@@ -16,29 +16,18 @@
             "queryPid":null
         },
         "deviceId":24061,
-        "annotation":{
-            "annotationId":9925620,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-10T20:10:40.555Z",
-            "endDate":"2022-03-10T20:10:40.555Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-10T20:10:40.555Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24061,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000619) (24061)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24061&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000619%29+%2824061%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "1":{
         "locationCode":"BACME.W1",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANEA000646",
-        "begin":"2024-06-13T02:53:07.000Z",
+        "begin":"2024-06-13",
         "end":null,
         "lat":48.314654,
         "lon":-126.058199,
@@ -51,29 +40,18 @@
             "queryPid":null
         },
         "deviceId":24074,
-        "annotation":{
-            "annotationId":20470400,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-20585 (Start Command)",
-            "createdBy":9690,
-            "startDate":"2026-10-07T18:30:05.221Z",
-            "endDate":"2026-10-07T18:30:05.221Z",
-            "flagged":false,
-            "modifiedBy":9690,
-            "modifiedDate":"2026-10-07T18:30:05.221Z",
-            "modifyByName":"Duncan Hogg",
-            "published":true,
-            "resourceId":24074,
-            "resourceName":"Nanometrics TitanEA (S\/N 000646) (24074)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24074&resourceFilter.resource.name=Nanometrics+TitanEA+%28S%2FN+000646%29+%2824074%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "2":{
         "locationCode":"BACND.Z1",
         "deviceCategoryCode":"TILTMTR",
         "deviceCode":"RBRTILTMETERACCBPR63056",
-        "begin":"2021-02-10T18:03:00.000Z",
+        "begin":"2021-02-10",
         "end":null,
         "lat":48.345482,
         "lon":-126.157439,
@@ -86,29 +64,18 @@
             "queryPid":null
         },
         "deviceId":24154,
-        "annotation":{
-            "annotationId":20242900,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
-            "createdBy":15223,
-            "startDate":"2026-08-18T18:00:00.239Z",
-            "endDate":"2026-08-19T01:00:00.000Z",
-            "flagged":false,
-            "modifiedBy":15223,
-            "modifiedDate":"2026-08-20T23:50:23.031Z",
-            "modifyByName":"Dilumie Abeysirigunawardena",
-            "published":true,
-            "resourceId":10000,
-            "resourceName":"Neptune Root Node (10000)",
-            "resourceTypeId":1000,
-            "resourceTypeName":"Device Data"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24154&resourceFilter.resource.name=RBRconcerto+Tilt+Meter+ACC.BPR+63056+%2824154%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "3":{
         "locationCode":"BAMF",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000637",
-        "begin":"2017-07-07T01:00:00.000Z",
+        "begin":"2017-07-07",
         "end":null,
         "lat":48.83533,
         "lon":-125.13514,
@@ -121,29 +88,30 @@
             "queryPid":null
         },
         "deviceId":24064,
+        "status":"yellow",
+        "notes":[
+            {
+                "id":4070940,
+                "level":"yellow",
+                "label":"Commissioning",
+                "text":"for Bamfield Station deployment",
+                "start":"2017-07-17",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24064&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000637%29+%2824064%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":15451900,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":114360,
-            "startDate":"2024-11-01T22:33:16.882Z",
-            "endDate":"2024-11-01T22:33:16.882Z",
-            "flagged":false,
-            "modifiedBy":114360,
-            "modifiedDate":"2024-11-01T22:33:16.882Z",
-            "modifyByName":"Patrick Frisby",
-            "published":true,
-            "resourceId":24064,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000637) (24064)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":4070940,
+            "annotationSummary":"for Bamfield Station deployment",
+            "startDate":"2017-07-17",
+            "resourceName":"Nanometrics Titan SMA (S\/N 000637)"
         }
     },
     "4":{
         "locationCode":"CBC27",
         "deviceCategoryCode":"BBS",
         "deviceCode":"MARISSEISMOMETERTR1371",
-        "begin":"2025-08-29T23:26:38.000Z",
+        "begin":"2025-08-29",
         "end":null,
         "lat":47.756135,
         "lon":-127.731713,
@@ -151,29 +119,49 @@
         "heading":357.0,
         "citation":null,
         "deviceId":74380,
-        "annotation":{
-            "annotationId":20477900,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
-            "createdBy":48400,
-            "startDate":"2026-10-19T17:04:00.444Z",
-            "endDate":"2026-10-19T17:15:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-10-19T22:01:15.799Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":74380,
-            "resourceName":"Maris Seismometer TR1371 (74380)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=74380&resourceFilter.resource.name=Maris+Seismometer+TR1371+%2874380%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "5":{
+        "locationCode":"CBC27.SC",
+        "deviceCategoryCode":"BBS",
+        "deviceCode":"SDSSMARTCABLE4BD77",
+        "begin":"2025-08-30",
+        "end":null,
+        "lat":47.756506,
+        "lon":-127.73156,
+        "depth":2663.0,
+        "heading":0.0,
+        "citation":null,
+        "deviceId":89742,
+        "status":"yellow",
+        "notes":[
+            {
+                "id":20606100,
+                "level":"yellow",
+                "label":"Open note",
+                "text":"Data Products are currently under development | high",
+                "start":"2026-12-09",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=89742&resourceFilter.resource.name=Subsea+Data+Systems+SMART+Cable+Sensor+System+4BD77+%2889742%29&resourceFilter.includeTopology=true",
+        "annotation":{
+            "annotationId":20606100,
+            "annotationSummary":"Data Products are currently under development | high",
+            "startDate":"2026-12-09",
+            "resourceName":"Subsea Data Systems SMART Cable Sensor System 4BD77"
+        }
+    },
+    "6":{
         "locationCode":"CBC27.W1",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANEA000788",
-        "begin":"2018-07-23T11:12:39.000Z",
+        "begin":"2018-07-23",
         "end":null,
         "lat":47.756685,
         "lon":-127.731932,
@@ -186,29 +174,18 @@
             "queryPid":null
         },
         "deviceId":24433,
-        "annotation":{
-            "annotationId":20242900,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
-            "createdBy":15223,
-            "startDate":"2026-08-18T18:00:00.239Z",
-            "endDate":"2026-08-19T01:00:00.000Z",
-            "flagged":false,
-            "modifiedBy":15223,
-            "modifiedDate":"2026-08-20T23:50:23.031Z",
-            "modifyByName":"Dilumie Abeysirigunawardena",
-            "published":true,
-            "resourceId":10000,
-            "resourceName":"Neptune Root Node (10000)",
-            "resourceTypeId":1000,
-            "resourceTypeName":"Device Data"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24433&resourceFilter.resource.name=Nanometrics+TitanEA+%28S%2FN+000788%29+%2824433%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "6":{
+    "7":{
         "locationCode":"CBC27.Z1",
         "deviceCategoryCode":"TILTMTR",
         "deviceCode":"RBRTILTMETERACCBPR63057",
-        "begin":"2018-06-24T08:34:57.000Z",
+        "begin":"2018-06-24",
         "end":null,
         "lat":47.756717,
         "lon":-127.731602,
@@ -221,71 +198,75 @@
             "queryPid":null
         },
         "deviceId":24155,
-        "annotation":{
-            "annotationId":20242900,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
-            "createdBy":15223,
-            "startDate":"2026-08-18T18:00:00.239Z",
-            "endDate":"2026-08-19T01:00:00.000Z",
-            "flagged":false,
-            "modifiedBy":15223,
-            "modifiedDate":"2026-08-20T23:50:23.031Z",
-            "modifyByName":"Dilumie Abeysirigunawardena",
-            "published":true,
-            "resourceId":10000,
-            "resourceName":"Neptune Root Node (10000)",
-            "resourceTypeId":1000,
-            "resourceTypeName":"Device Data"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24155&resourceFilter.resource.name=RBRconcerto+Tilt+Meter+ACC.BPR+63057+%2824155%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "7":{
+    "8":{
         "locationCode":"CDFE",
         "deviceCategoryCode":"TILTMTR",
         "deviceCode":"RBRQUARTZ3APT207597",
-        "begin":"2022-08-05T06:10:45.000Z",
+        "begin":"2022-08-05",
         "end":null,
         "lat":48.618407,
         "lon":-127.03806,
         "depth":1748.0,
         "heading":0.0,
         "citation":null,
-        "deviceId":null,
+        "deviceId":65940,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=65940&resourceFilter.resource.name=RBRquartz3+APT+SN+207597+%2865940%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "8":{
+    "9":{
         "locationCode":"CDFM",
         "deviceCategoryCode":"TILTMTR",
         "deviceCode":"RBRQUARTZ3APT207598",
-        "begin":"2021-08-08T09:34:32.000Z",
+        "begin":"2021-08-08",
         "end":null,
         "lat":48.599443,
         "lon":-127.079427,
         "depth":2504.0,
         "heading":108.0,
         "citation":null,
-        "deviceId":null,
+        "deviceId":67540,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=67540&resourceFilter.resource.name=RBRquartz3+APT+SN+207598+%2867540%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "9":{
+    "10":{
         "locationCode":"CDFW",
         "deviceCategoryCode":"TILTMTR",
         "deviceCode":"RBRQUARTZ3APT207599",
-        "begin":"2021-08-09T04:13:13.000Z",
+        "begin":"2021-08-09",
         "end":null,
         "lat":48.570747,
         "lon":-127.137591,
         "depth":2559.0,
         "heading":0.0,
         "citation":null,
-        "deviceId":null,
+        "deviceId":67560,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=67560&resourceFilter.resource.name=RBRquartz3+APT+SN+207599+%2867560%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "10":{
+    "11":{
         "locationCode":"CLRS",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN000943",
-        "begin":"2016-09-07T00:00:00.000Z",
+        "begin":"2016-09-07",
         "end":null,
         "lat":48.82032,
         "lon":-124.1309,
@@ -298,29 +279,18 @@
             "queryPid":null
         },
         "deviceId":24411,
-        "annotation":{
-            "annotationId":9926070,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-10T21:41:00.442Z",
-            "endDate":"2022-03-10T21:41:00.442Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-10T21:41:00.442Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24411,
-            "resourceName":"Nanometrics Titan (S\/N 000943) (24411)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24411&resourceFilter.resource.name=Nanometrics+Titan+%28S%2FN+000943%29+%2824411%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "11":{
+    "12":{
         "locationCode":"CMBR",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000636",
-        "begin":"2019-07-24T00:00:00.000Z",
+        "begin":"2019-07-24",
         "end":null,
         "lat":49.59497,
         "lon":-125.01135,
@@ -333,29 +303,18 @@
             "queryPid":null
         },
         "deviceId":24063,
-        "annotation":{
-            "annotationId":15625900,
-            "annotationSource":"DMAS",
-            "annotationSummary":", (Start Command)",
-            "createdBy":22915,
-            "startDate":"2024-12-23T20:30:50.077Z",
-            "endDate":"2024-12-23T20:30:50.077Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2024-12-23T20:30:50.077Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24063,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000636) (24063)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24063&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000636%29+%2824063%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "12":{
+    "13":{
         "locationCode":"CQS64.W1",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANEA000787",
-        "begin":"2018-07-30T07:14:55.000Z",
+        "begin":"2018-07-30",
         "end":null,
         "lat":48.699718,
         "lon":-126.872618,
@@ -368,29 +327,18 @@
             "queryPid":null
         },
         "deviceId":24432,
-        "annotation":{
-            "annotationId":20527900,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | JB-08 lost comms (OPE-1273)",
-            "createdBy":48400,
-            "startDate":"2026-11-22T16:21:00.908Z",
-            "endDate":"2026-11-22T17:03:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-11-23T16:59:21.085Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":10110,
-            "resourceName":"OceanWorks Junction Box JB-08 (10110)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24432&resourceFilter.resource.name=Nanometrics+TitanEA+%28S%2FN+000787%29+%2824432%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "13":{
+    "14":{
         "locationCode":"ENEF",
         "deviceCategoryCode":"BBS",
         "deviceCode":"MARISSEISMOMETERTR1302",
-        "begin":"2022-07-31T21:54:54.000Z",
+        "begin":"2022-07-31",
         "end":null,
         "lat":47.95835,
         "lon":-129.03553,
@@ -398,29 +346,18 @@
         "heading":344.0,
         "citation":null,
         "deviceId":39380,
-        "annotation":{
-            "annotationId":20478000,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
-            "createdBy":48400,
-            "startDate":"2026-10-19T17:04:00.758Z",
-            "endDate":"2026-10-19T17:15:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-10-19T22:01:57.050Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":39380,
-            "resourceName":"Maris Seismometer TR1302 (0516) (39380)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=39380&resourceFilter.resource.name=Maris+Seismometer+TR1302+%280516%29+%2839380%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "14":{
+    "15":{
         "locationCode":"ENWF",
         "deviceCategoryCode":"BBS",
         "deviceCode":"NANOMETRICSOBST360015378",
-        "begin":"2026-08-27T22:11:00.000Z",
+        "begin":"2026-08-27",
         "end":null,
         "lat":47.959696,
         "lon":-129.124477,
@@ -428,29 +365,18 @@
         "heading":0.0,
         "citation":null,
         "deviceId":93062,
-        "annotation":{
-            "annotationId":20478100,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
-            "createdBy":48400,
-            "startDate":"2026-10-19T17:04:00.000Z",
-            "endDate":"2026-10-19T17:15:01.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-10-19T22:02:31.787Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":93062,
-            "resourceName":"Nanometrics Ocean Bottom Seismometer T360-01 SN 015378 (93062)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=93062&resourceFilter.resource.name=Nanometrics+Ocean+Bottom+Seismometer+T360-01+SN+015378+%2893062%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "15":{
+    "16":{
         "locationCode":"ERMD",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000834",
-        "begin":"2018-10-09T17:45:00.000Z",
+        "begin":"2018-10-09",
         "end":null,
         "lat":49.19781,
         "lon":-123.11988,
@@ -463,29 +389,18 @@
             "queryPid":null
         },
         "deviceId":24310,
-        "annotation":{
-            "annotationId":11838110,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2024-01-24T23:59:19.124Z",
-            "endDate":"2024-01-24T23:59:19.124Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2024-01-24T23:59:19.124Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24310,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000834) (24310)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24310&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000834%29+%2824310%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "16":{
+    "17":{
         "locationCode":"GLRI",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001571",
-        "begin":"2022-03-23T00:00:00.000Z",
+        "begin":"2022-03-23",
         "end":null,
         "lat":49.778594,
         "lon":-126.047062,
@@ -498,29 +413,18 @@
             "queryPid":null
         },
         "deviceId":66940,
-        "annotation":{
-            "annotationId":19257500,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2026-01-26T22:59:53.922Z",
-            "endDate":"2026-01-26T22:59:53.922Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2026-01-26T22:59:53.922Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":66940,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001571) (66940)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=66940&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001571%29+%2866940%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "17":{
+    "18":{
         "locationCode":"JRDR",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001702",
-        "begin":"2023-01-11T00:00:00.000Z",
+        "begin":"2023-01-11",
         "end":null,
         "lat":48.420143,
         "lon":-124.045709,
@@ -533,29 +437,18 @@
             "queryPid":null
         },
         "deviceId":68500,
-        "annotation":{
-            "annotationId":19211000,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-11T19:59:09.524Z",
-            "endDate":"2025-12-11T19:59:09.524Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-11T19:59:09.524Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":68500,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001702) (68500)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=68500&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001702%29+%2868500%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "18":{
+    "19":{
         "locationCode":"KEMF",
         "deviceCategoryCode":"SPS",
         "deviceCode":"GEOSENSESEISMO116",
-        "begin":"2014-05-19T02:49:51.000Z",
+        "begin":"2014-05-19",
         "end":null,
         "lat":47.948572,
         "lon":-129.098661,
@@ -568,29 +461,18 @@
             "queryPid":null
         },
         "deviceId":11157,
-        "annotation":{
-            "annotationId":20485700,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Quality | Noise on seismometer - maybe critter",
-            "createdBy":48400,
-            "startDate":"2026-10-30T00:00:00.982Z",
-            "endDate":"2026-11-01T00:00:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-11-02T17:38:51.140Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":11157,
-            "resourceName":"Geosense Short Period Seismometer 116 (11157)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=11157&resourceFilter.resource.name=Geosense+Short+Period+Seismometer+116+%2811157%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "19":{
+    "20":{
         "locationCode":"KEMO",
         "deviceCategoryCode":"BBS",
         "deviceCode":"GURALPORCUSBBST310920",
-        "begin":"2023-06-29T10:41:14.000Z",
+        "begin":"2023-06-29",
         "end":null,
         "lat":47.924023,
         "lon":-129.108121,
@@ -603,29 +485,18 @@
             "queryPid":null
         },
         "deviceId":74400,
-        "annotation":{
-            "annotationId":20477800,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
-            "createdBy":48400,
-            "startDate":"2026-10-19T17:04:00.331Z",
-            "endDate":"2026-10-19T17:15:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-10-19T21:59:25.979Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":74400,
-            "resourceName":"Guralp Orcus Broadband Seismometer SN T310920 (74400)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=74400&resourceFilter.resource.name=Guralp+Orcus+Broadband+Seismometer+SN+T310920+%2874400%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "20":{
+    "21":{
         "locationCode":"KYUQ",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001567",
-        "begin":"2022-06-02T02:47:00.000Z",
+        "begin":"2022-06-02",
         "end":null,
         "lat":50.03308,
         "lon":-127.373667,
@@ -638,29 +509,18 @@
             "queryPid":null
         },
         "deviceId":66820,
-        "annotation":{
-            "annotationId":20487900,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":114360,
-            "startDate":"2026-11-04T18:20:09.435Z",
-            "endDate":"2026-11-04T18:20:09.435Z",
-            "flagged":false,
-            "modifiedBy":114360,
-            "modifiedDate":"2026-11-04T18:20:09.435Z",
-            "modifyByName":"Patrick Frisby",
-            "published":true,
-            "resourceId":66820,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001567) (66820)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=66820&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001567%29+%2866820%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "21":{
+    "22":{
         "locationCode":"MGRB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN001110",
-        "begin":"2017-10-24T00:00:00.000Z",
+        "begin":"2017-10-24",
         "end":null,
         "lat":48.99973,
         "lon":-124.69705,
@@ -673,29 +533,18 @@
             "queryPid":null
         },
         "deviceId":29599,
-        "annotation":{
-            "annotationId":5920180,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-12348 (Start Command)",
-            "createdBy":22915,
-            "startDate":"2019-07-05T23:32:29.033Z",
-            "endDate":"2019-07-05T23:32:29.033Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2019-07-05T23:32:29.033Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":29599,
-            "resourceName":"Nanometrics Titan (S\/N 001110) (29599)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=29599&resourceFilter.resource.name=Nanometrics+Titan+%28S%2FN+001110%29+%2829599%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "22":{
+    "23":{
         "locationCode":"NANA",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000819",
-        "begin":"2024-12-18T20:27:00.000Z",
+        "begin":"2024-12-18",
         "end":null,
         "lat":49.237216,
         "lon":-124.063018,
@@ -708,29 +557,30 @@
             "queryPid":null
         },
         "deviceId":24309,
+        "status":"yellow",
+        "notes":[
+            {
+                "id":15689200,
+                "level":"yellow",
+                "label":"Commissioning",
+                "text":"(Aspen Grove)",
+                "start":"2024-12-18",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24309&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000819%29+%2824309%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":19214600,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-12T17:54:58.919Z",
-            "endDate":"2025-12-12T17:54:58.919Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-12T17:54:58.919Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":24309,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000819) (24309)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":15689200,
+            "annotationSummary":"(Aspen Grove)",
+            "startDate":"2024-12-18",
+            "resourceName":"Nanometrics Titan SMA (S\/N 000819)"
         }
     },
-    "23":{
+    "24":{
         "locationCode":"NC27",
         "deviceCategoryCode":"BBS",
         "deviceCode":"GURALPORCUSBBST311164",
-        "begin":"2023-07-12T02:34:50.000Z",
+        "begin":"2023-07-12",
         "end":null,
         "lat":47.76258,
         "lon":-127.758102,
@@ -743,29 +593,30 @@
             "queryPid":null
         },
         "deviceId":80732,
+        "status":"yellow",
+        "notes":[
+            {
+                "id":11789750,
+                "level":"yellow",
+                "label":"Data quality",
+                "text":"Lots of gaps and noise on all three hig-rate velocity channels. Instrument cannot be reset as connections to JB ar weak",
+                "start":"2023-12-14",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=80732&resourceFilter.resource.name=Guralp+Orcus+Broadband+Seismometer+SN+T311164+%2880732%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":20485900,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | Comms down - OPE-1264",
-            "createdBy":48400,
-            "startDate":"2026-10-31T01:31:00.053Z",
-            "endDate":"2026-10-31T02:00:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-11-02T17:46:09.908Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":10513,
-            "resourceName":"OceanWorks Junction Box JB-13 (10513)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":11789750,
+            "annotationSummary":"Lots of gaps and noise on all three hig-rate velocity channels. Instrument cannot be reset as connections to JB ar weak",
+            "startDate":"2023-12-14",
+            "resourceName":"Guralp Orcus Broadband Seismometer SN T311164"
         }
     },
-    "24":{
+    "25":{
         "locationCode":"NC89",
         "deviceCategoryCode":"BBS",
         "deviceCode":"GURALPBBSEISMO2217",
-        "begin":"2009-09-17T13:18:56.000Z",
+        "begin":"2009-09-17",
         "end":null,
         "lat":48.670537,
         "lon":-126.848767,
@@ -778,29 +629,18 @@
             "queryPid":null
         },
         "deviceId":22057,
-        "annotation":{
-            "annotationId":20502700,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":88490,
-            "startDate":"2026-11-10T21:04:31.906Z",
-            "endDate":"2026-11-10T21:04:31.906Z",
-            "flagged":false,
-            "modifiedBy":88490,
-            "modifiedDate":"2026-11-10T21:04:31.906Z",
-            "modifyByName":"Richard Burdick",
-            "published":true,
-            "resourceId":24076,
-            "resourceName":"OceanWorks Junction Box JB-19 (24076)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=22057&resourceFilter.resource.name=Guralp+CMG-IT+Broadband+Seismometer+2217+%2822057%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "25":{
+    "26":{
         "locationCode":"NC89.W1",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANEA000647",
-        "begin":"2017-06-08T19:17:35.000Z",
+        "begin":"2017-06-08",
         "end":null,
         "lat":48.670473,
         "lon":-126.847701,
@@ -813,29 +653,18 @@
             "queryPid":null
         },
         "deviceId":24075,
-        "annotation":{
-            "annotationId":20502900,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":88490,
-            "startDate":"2026-11-10T21:04:48.828Z",
-            "endDate":"2026-11-10T21:04:48.828Z",
-            "flagged":false,
-            "modifiedBy":88490,
-            "modifiedDate":"2026-11-10T21:04:48.828Z",
-            "modifyByName":"Richard Burdick",
-            "published":true,
-            "resourceId":24075,
-            "resourceName":"Nanometrics TitanEA (S\/N 000647) (24075)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24075&resourceFilter.resource.name=Nanometrics+TitanEA+%28S%2FN+000647%29+%2824075%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "26":{
+    "27":{
         "locationCode":"NC89.Z1",
         "deviceCategoryCode":"TILTMTR",
         "deviceCode":"RBRTILTMETERACCBPR63055",
-        "begin":"2017-06-14T11:27:53.000Z",
+        "begin":"2017-06-14",
         "end":null,
         "lat":48.67087,
         "lon":-126.848141,
@@ -848,29 +677,18 @@
             "queryPid":null
         },
         "deviceId":24150,
-        "annotation":{
-            "annotationId":20503800,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":88490,
-            "startDate":"2026-11-10T21:22:25.591Z",
-            "endDate":"2026-11-10T21:22:25.591Z",
-            "flagged":false,
-            "modifiedBy":88490,
-            "modifiedDate":"2026-11-10T21:22:25.591Z",
-            "modifyByName":"Richard Burdick",
-            "published":true,
-            "resourceId":24150,
-            "resourceName":"RBRconcerto Tilt Meter ACC.BPR 63055 (24150)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24150&resourceFilter.resource.name=RBRconcerto+Tilt+Meter+ACC.BPR+63055+%2824150%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "27":{
+    "28":{
         "locationCode":"NCBC",
         "deviceCategoryCode":"BBS",
         "deviceCode":"GURALPBBSEISMO2218",
-        "begin":"2009-09-08T11:04:24.000Z",
+        "begin":"2009-09-08",
         "end":null,
         "lat":48.427533,
         "lon":-126.175182,
@@ -883,29 +701,18 @@
             "queryPid":null
         },
         "deviceId":13117,
-        "annotation":{
-            "annotationId":20478300,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
-            "createdBy":48400,
-            "startDate":"2026-10-19T17:04:00.247Z",
-            "endDate":"2026-10-19T17:15:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-10-19T22:03:46.270Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":13117,
-            "resourceName":"Guralp CMG-IT Broadband Seismometer 2218 (13117)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=13117&resourceFilter.resource.name=Guralp+CMG-IT+Broadband+Seismometer+2218+%2813117%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "28":{
+    "29":{
         "locationCode":"NCBC.W1",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANEA000145",
-        "begin":"2022-08-06T00:19:00.000Z",
+        "begin":"2022-08-06",
         "end":null,
         "lat":48.426575,
         "lon":-126.174652,
@@ -918,29 +725,46 @@
             "queryPid":null
         },
         "deviceId":23454,
+        "status":"red",
+        "notes":[
+            {
+                "id":19676800,
+                "level":"red",
+                "label":"Compromised",
+                "text":"No data due to communication issues",
+                "start":"2026-04-14",
+                "own":true
+            },
+            {
+                "id":19676700,
+                "level":"red",
+                "label":"Data gap",
+                "text":"No data, instrument not responsive",
+                "start":"2026-04-14",
+                "own":true
+            },
+            {
+                "id":10354430,
+                "level":"yellow",
+                "label":"Commissioning",
+                "text":"",
+                "start":"2022-08-17",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=23454&resourceFilter.resource.name=Nanometrics+TitanEA+%28S%2FN+000145%29+%2823454%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":20396500,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 1",
-            "createdBy":88490,
-            "startDate":"2026-08-31T21:26:09.331Z",
-            "endDate":"2026-08-31T21:26:09.331Z",
-            "flagged":false,
-            "modifiedBy":88490,
-            "modifiedDate":"2026-08-31T21:26:09.331Z",
-            "modifyByName":"Richard Burdick",
-            "published":true,
-            "resourceId":23454,
-            "resourceName":"Nanometrics TitanEA (S\/N 000145) (23454)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":19676800,
+            "annotationSummary":"No data due to communication issues",
+            "startDate":"2026-04-14",
+            "resourceName":"Nanometrics TitanEA (S\/N 000145)"
         }
     },
-    "29":{
+    "30":{
         "locationCode":"NCHR",
         "deviceCategoryCode":"SPS",
         "deviceCode":"GEOSENSESEISMO117",
-        "begin":"2016-06-19T23:42:16.000Z",
+        "begin":"2016-06-19",
         "end":null,
         "lat":47.973638,
         "lon":-129.081918,
@@ -953,29 +777,18 @@
             "queryPid":null
         },
         "deviceId":16001,
-        "annotation":{
-            "annotationId":20478500,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | DDS work on the seismic instruments - data gaps due to shutdowns",
-            "createdBy":48400,
-            "startDate":"2026-10-19T17:04:00.899Z",
-            "endDate":"2026-10-19T17:15:00.000Z",
-            "flagged":false,
-            "modifiedBy":48400,
-            "modifiedDate":"2026-10-19T22:04:40.151Z",
-            "modifyByName":"Angela Schlesinger",
-            "published":true,
-            "resourceId":16001,
-            "resourceName":"Geosense Short Period Seismometer 117 (16001)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=16001&resourceFilter.resource.name=Geosense+Short+Period+Seismometer+117+%2816001%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "30":{
+    "31":{
         "locationCode":"NCSB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN001113",
-        "begin":"2018-07-16T00:00:00.000Z",
+        "begin":"2018-07-16",
         "end":null,
         "lat":50.40301,
         "lon":-126.0559,
@@ -988,29 +801,30 @@
             "queryPid":null
         },
         "deviceId":29659,
+        "status":"yellow",
+        "notes":[
+            {
+                "id":5499510,
+                "level":"yellow",
+                "label":"Data quality",
+                "text":"Device re-connects regularly (~30min) to the driver machine",
+                "start":"2018-12-10",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=29659&resourceFilter.resource.name=Nanometrics+Titan+%28S%2FN+1113%29+%2829659%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":5920220,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-12348 (Start Command)",
-            "createdBy":22915,
-            "startDate":"2019-07-05T23:34:25.947Z",
-            "endDate":"2019-07-05T23:34:25.947Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2019-07-05T23:34:25.947Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":29659,
-            "resourceName":"Nanometrics Titan (S\/N 1113) (29659)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":5499510,
+            "annotationSummary":"Device re-connects regularly (~30min) to the driver machine",
+            "startDate":"2018-12-10",
+            "resourceName":"Nanometrics Titan (S\/N 1113)"
         }
     },
-    "31":{
+    "32":{
         "locationCode":"NITI",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001682",
-        "begin":"2022-11-01T21:30:00.000Z",
+        "begin":"2022-11-01",
         "end":null,
         "lat":48.860686,
         "lon":-124.655785,
@@ -1023,99 +837,113 @@
             "queryPid":null
         },
         "deviceId":68440,
-        "annotation":{
-            "annotationId":15415400,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Set Log Level Command to INFO",
-            "createdBy":22915,
-            "startDate":"2024-10-21T19:18:09.569Z",
-            "endDate":"2024-10-21T19:18:09.569Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2024-10-21T19:18:09.569Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":68440,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001682) (68440)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=68440&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001682%29+%2868440%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "32":{
+    "33":{
         "locationCode":"NSMTC.B1",
         "deviceCategoryCode":"BBS",
         "deviceCode":"SILICONAUDIOULN0536",
-        "begin":"2017-08-18T00:00:00.000Z",
+        "begin":"2017-08-18",
         "end":null,
         "lat":48.648681,
         "lon":-123.446181,
         "depth":244.0,
         "heading":null,
         "citation":null,
-        "deviceId":null,
+        "deviceId":24046,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24046&resourceFilter.resource.name=Silicon+Audio+Ultra+Low+Noise+Seismometer+SN+0536+%2824046%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "33":{
+    "34":{
         "locationCode":"NSMTC.B2",
         "deviceCategoryCode":"BBS",
         "deviceCode":"SILICONAUDIOULN0537",
-        "begin":"2017-08-18T00:00:00.000Z",
+        "begin":"2017-08-18",
         "end":null,
         "lat":48.648681,
         "lon":-123.446181,
         "depth":274.0,
         "heading":null,
         "citation":null,
-        "deviceId":null,
+        "deviceId":24203,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24203&resourceFilter.resource.name=Silicon+Audio+Ultra+Low+noise+Seismometer+SN+0537+%2824203%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "34":{
+    "35":{
         "locationCode":"NSMTC.B3",
         "deviceCategoryCode":"BBS",
         "deviceCode":"SILICONAUDIOULN0539",
-        "begin":"2017-08-18T00:00:00.000Z",
+        "begin":"2017-08-18",
         "end":null,
         "lat":48.648681,
         "lon":-123.446181,
         "depth":305.0,
         "heading":null,
         "citation":null,
-        "deviceId":null,
+        "deviceId":24202,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24202&resourceFilter.resource.name=Silicon+Audio+Ultra+Low+noise+Seismometer+SN+0539+%2824202%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "35":{
+    "36":{
         "locationCode":"NSMTC.G1",
         "deviceCategoryCode":"SPS",
         "deviceCode":"GEOSPACEHS13C_238328",
-        "begin":"2017-08-18T00:00:00.000Z",
+        "begin":"2017-08-18",
         "end":null,
         "lat":48.648681,
         "lon":-123.446181,
         "depth":-8.0,
         "heading":null,
         "citation":null,
-        "deviceId":null,
+        "deviceId":22936,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=22936&resourceFilter.resource.name=Geospace+HS-1+3C+SN+238328+%2822936%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "36":{
+    "37":{
         "locationCode":"NSMTC.G2",
         "deviceCategoryCode":"SPS",
         "deviceCode":"LBNLGEOPHONE3C01",
-        "begin":"2017-08-18T00:00:00.000Z",
+        "begin":"2017-08-18",
         "end":null,
         "lat":48.648681,
         "lon":-123.446181,
         "depth":308.0,
         "heading":null,
         "citation":null,
-        "deviceId":null,
+        "deviceId":22935,
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=22935&resourceFilter.resource.name=LBNL+Custom+Geophone+with+Geospace+Technologies+GS-11D-3C+%2822935%29&resourceFilter.includeTopology=true",
         "annotation":null
     },
-    "37":{
+    "38":{
         "locationCode":"PALI",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000353M",
-        "begin":"2018-12-06T00:00:00.000Z",
+        "begin":"2018-12-06",
         "end":null,
         "lat":50.42978,
         "lon":-127.4881,
@@ -1128,29 +956,18 @@
             "queryPid":null
         },
         "deviceId":24324,
-        "annotation":{
-            "annotationId":19718000,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":110080,
-            "startDate":"2026-05-20T18:26:38.273Z",
-            "endDate":"2026-05-20T18:26:38.273Z",
-            "flagged":false,
-            "modifiedBy":110080,
-            "modifiedDate":"2026-05-20T18:26:38.273Z",
-            "modifyByName":"Sullivan Mair",
-            "published":true,
-            "resourceId":24324,
-            "resourceName":"Nanometrics Titan SMA (S\/N 00353) (24324)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24324&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+00353%29+%2824324%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "38":{
+    "39":{
         "locationCode":"PGC5",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000640",
-        "begin":"2019-02-05T00:00:00.000Z",
+        "begin":"2019-02-05",
         "end":null,
         "lat":48.64983,
         "lon":-123.45206,
@@ -1163,29 +980,18 @@
             "queryPid":null
         },
         "deviceId":24067,
-        "annotation":{
-            "annotationId":9927410,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-11T17:13:58.552Z",
-            "endDate":"2022-03-11T17:13:58.552Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-11T17:13:58.552Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24067,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000640) (24067)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24067&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000640%29+%2824067%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "39":{
+    "40":{
         "locationCode":"PHRD",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000617",
-        "begin":"2019-06-26T00:00:00.000Z",
+        "begin":"2019-06-26",
         "end":null,
         "lat":50.70615,
         "lon":-127.514717,
@@ -1198,29 +1004,30 @@
             "queryPid":null
         },
         "deviceId":24059,
+        "status":"red",
+        "notes":[
+            {
+                "id":19276700,
+                "level":"red",
+                "label":"Compromised",
+                "text":"Site offline",
+                "start":"2025-12-13",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24059&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000617%29+%2824059%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":20487400,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":114360,
-            "startDate":"2026-11-03T21:51:14.813Z",
-            "endDate":"2026-11-03T21:51:14.813Z",
-            "flagged":false,
-            "modifiedBy":114360,
-            "modifiedDate":"2026-11-03T21:51:14.813Z",
-            "modifyByName":"Patrick Frisby",
-            "published":true,
-            "resourceId":24059,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000617) (24059)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":19276700,
+            "annotationSummary":"Site offline",
+            "startDate":"2025-12-13",
+            "resourceName":"Nanometrics Titan SMA (S\/N 000617)"
         }
     },
-    "40":{
+    "41":{
         "locationCode":"PRAL.W1",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANEA000131",
-        "begin":"2017-01-12T00:00:00.000Z",
+        "begin":"2017-01-12",
         "end":null,
         "lat":49.218886,
         "lon":-124.811812,
@@ -1233,29 +1040,30 @@
             "queryPid":null
         },
         "deviceId":23650,
+        "status":"red",
+        "notes":[
+            {
+                "id":3627850,
+                "level":"red",
+                "label":"Data gap",
+                "text":"",
+                "start":"2017-03-25",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=23650&resourceFilter.resource.name=Nanometrics+TitanEA+%28S%2FN+000131%29+%2823650%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":20242900,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Data Gap | due to communication failure (SYS-20444)",
-            "createdBy":15223,
-            "startDate":"2026-08-18T18:00:00.239Z",
-            "endDate":"2026-08-19T01:00:00.000Z",
-            "flagged":false,
-            "modifiedBy":15223,
-            "modifiedDate":"2026-08-20T23:50:23.031Z",
-            "modifyByName":"Dilumie Abeysirigunawardena",
-            "published":true,
-            "resourceId":10000,
-            "resourceName":"Neptune Root Node (10000)",
-            "resourceTypeId":1000,
-            "resourceTypeName":"Device Data"
+            "annotationId":3627850,
+            "annotationSummary":"",
+            "startDate":"2017-03-25",
+            "resourceName":"Nanometrics TitanEA (S\/N 000131)"
         }
     },
-    "41":{
+    "42":{
         "locationCode":"PRAL.W2",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001570",
-        "begin":"2022-03-24T00:00:00.000Z",
+        "begin":"2022-03-24",
         "end":null,
         "lat":49.218886,
         "lon":-124.811812,
@@ -1268,29 +1076,18 @@
             "queryPid":null
         },
         "deviceId":66920,
-        "annotation":{
-            "annotationId":19649100,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2026-04-16T16:54:49.283Z",
-            "endDate":"2026-04-16T16:54:49.283Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2026-04-16T16:54:49.283Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":66920,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001570) (66920)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=66920&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001570%29+%2866920%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "42":{
+    "43":{
         "locationCode":"PREN",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001683",
-        "begin":"2022-11-24T22:53:00.000Z",
+        "begin":"2022-11-24",
         "end":null,
         "lat":48.556529,
         "lon":-124.399594,
@@ -1303,29 +1100,18 @@
             "queryPid":null
         },
         "deviceId":68460,
-        "annotation":{
-            "annotationId":19212400,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-11T20:32:35.319Z",
-            "endDate":"2025-12-11T20:32:35.319Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-11T20:32:35.319Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":68460,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001683) (68460)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=68460&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001683%29+%2868460%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "43":{
+    "44":{
         "locationCode":"PTAL",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000845",
-        "begin":"2018-03-22T00:00:00.000Z",
+        "begin":"2018-03-22",
         "end":null,
         "lat":49.25632,
         "lon":-124.8611,
@@ -1338,29 +1124,18 @@
             "queryPid":null
         },
         "deviceId":24318,
-        "annotation":{
-            "annotationId":9927840,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-11T18:15:11.606Z",
-            "endDate":"2022-03-11T18:15:11.606Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-11T18:15:11.606Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24318,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000845) (24318)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24318&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000845%29+%2824318%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "44":{
+    "45":{
         "locationCode":"PTRF",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN000969",
-        "begin":"2017-02-17T00:30:00.000Z",
+        "begin":"2017-02-17",
         "end":null,
         "lat":48.54423,
         "lon":-124.41304,
@@ -1373,29 +1148,18 @@
             "queryPid":null
         },
         "deviceId":24412,
-        "annotation":{
-            "annotationId":9929800,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-12T01:14:20.700Z",
-            "endDate":"2022-03-12T01:14:20.700Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-12T01:14:20.700Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24412,
-            "resourceName":"Nanometrics Titan (S\/N 000969) (24412)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24412&resourceFilter.resource.name=Nanometrics+Titan+%28S%2FN+000969%29+%2824412%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "45":{
+    "46":{
         "locationCode":"QISL",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001573",
-        "begin":"2021-12-10T20:00:00.000Z",
+        "begin":"2021-12-10",
         "end":null,
         "lat":50.11631,
         "lon":-125.222188,
@@ -1408,29 +1172,18 @@
             "queryPid":null
         },
         "deviceId":67000,
-        "annotation":{
-            "annotationId":20181600,
-            "annotationSource":"DMAS",
-            "annotationSummary":".\n\n (Start Command)",
-            "createdBy":22915,
-            "startDate":"2026-08-04T19:51:09.825Z",
-            "endDate":"2026-08-04T19:51:09.825Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2026-08-04T19:51:09.825Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":67000,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001573) (67000)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=67000&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001573%29+%2867000%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "46":{
+    "47":{
         "locationCode":"QUAD",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000836",
-        "begin":"2018-10-24T00:00:00.000Z",
+        "begin":"2018-10-24",
         "end":null,
         "lat":50.13247,
         "lon":-125.33072,
@@ -1443,29 +1196,18 @@
             "queryPid":null
         },
         "deviceId":24311,
-        "annotation":{
-            "annotationId":10456810,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-10-03T18:11:21.839Z",
-            "endDate":"2022-10-03T18:11:21.839Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-10-03T18:11:21.839Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24311,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000836) (24311)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24311&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000836%29+%2824311%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
-    "47":{
+    "48":{
         "locationCode":"SAYW",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001569",
-        "begin":"2021-12-09T22:56:00.000Z",
+        "begin":"2021-12-09",
         "end":null,
         "lat":50.397276,
         "lon":-125.961756,
@@ -1478,59 +1220,18 @@
             "queryPid":null
         },
         "deviceId":66900,
-        "annotation":{
-            "annotationId":19212600,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-11T20:35:16.422Z",
-            "endDate":"2025-12-11T20:35:16.422Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-11T20:35:16.422Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":66900,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001569) (66900)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
-    },
-    "48":{
-        "locationCode":"SC",
-        "deviceCategoryCode":"BBS",
-        "deviceCode":"SDSSMARTCABLE4BD77",
-        "begin":"2025-08-30T01:52:07.000Z",
-        "end":null,
-        "lat":47.756506,
-        "lon":-127.73156,
-        "depth":2663.0,
-        "heading":0.0,
-        "citation":null,
-        "deviceId":89742,
-        "annotation":{
-            "annotationId":20474000,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 1",
-            "createdBy":110080,
-            "startDate":"2026-10-14T16:39:35.996Z",
-            "endDate":"2026-10-14T16:39:35.996Z",
-            "flagged":false,
-            "modifiedBy":110080,
-            "modifiedDate":"2026-10-14T16:39:35.996Z",
-            "modifyByName":"Sullivan Mair",
-            "published":true,
-            "resourceId":89742,
-            "resourceName":"Subsea Data Systems SMART Cable Sensor System 4BD77 (89742)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=66900&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001569%29+%2866900%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "49":{
         "locationCode":"SHPB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN001117",
-        "begin":"2019-06-07T00:00:00.000Z",
+        "begin":"2019-06-07",
         "end":null,
         "lat":49.3476,
         "lon":-126.25979,
@@ -1543,29 +1244,18 @@
             "queryPid":null
         },
         "deviceId":33039,
-        "annotation":{
-            "annotationId":15668500,
-            "annotationSource":"DMAS",
-            "annotationSummary":"b (Start Command)",
-            "createdBy":22915,
-            "startDate":"2025-02-06T07:19:38.211Z",
-            "endDate":"2025-02-06T07:19:38.211Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2025-02-06T07:19:38.211Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":33079,
-            "resourceName":"Earthquake Early Warning System Aggregator 43 (33079)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=33039&resourceFilter.resource.name=Nanometrics+Titan+%28S%2FN+001117%29+%2833039%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "50":{
         "locationCode":"SNCH",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001704",
-        "begin":"2022-08-15T19:00:00.000Z",
+        "begin":"2022-08-15",
         "end":null,
         "lat":48.468465,
         "lon":-123.296153,
@@ -1578,29 +1268,18 @@
             "queryPid":null
         },
         "deviceId":68540,
-        "annotation":{
-            "annotationId":19212800,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-11T20:37:38.773Z",
-            "endDate":"2025-12-11T20:37:38.773Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-11T20:37:38.773Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":68540,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001704) (68540)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=68540&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001704%29+%2868540%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "51":{
         "locationCode":"STRA",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000840",
-        "begin":"2018-10-17T00:00:00.000Z",
+        "begin":"2018-10-17",
         "end":null,
         "lat":49.90003,
         "lon":-125.64718,
@@ -1613,29 +1292,18 @@
             "queryPid":null
         },
         "deviceId":24313,
-        "annotation":{
-            "annotationId":9928390,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-11T19:31:01.782Z",
-            "endDate":"2022-03-11T19:31:01.782Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-11T19:31:01.782Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24313,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000840) (24313)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24313&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000840%29+%2824313%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "52":{
         "locationCode":"SYMB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN000895",
-        "begin":"2019-01-15T00:00:00.000Z",
+        "begin":"2019-01-15",
         "end":null,
         "lat":48.55929,
         "lon":-123.79893,
@@ -1648,29 +1316,30 @@
             "queryPid":null
         },
         "deviceId":30539,
+        "status":"yellow",
+        "notes":[
+            {
+                "id":5876800,
+                "level":"yellow",
+                "label":"Commissioning",
+                "text":"",
+                "start":"2019-06-27",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=30539&resourceFilter.resource.name=Nanometrics+Titan+%28S%2FN+000895%29+%2830539%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":9928860,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-11T22:16:42.667Z",
-            "endDate":"2022-03-11T22:16:42.667Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-11T22:16:42.667Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":30539,
-            "resourceName":"Nanometrics Titan (S\/N 000895) (30539)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":5876800,
+            "annotationSummary":"",
+            "startDate":"2019-06-27",
+            "resourceName":"Nanometrics Titan (S\/N 000895)"
         }
     },
     "53":{
         "locationCode":"TAHB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITAN001097",
-        "begin":"2019-06-28T00:00:00.000Z",
+        "begin":"2019-06-28",
         "end":null,
         "lat":49.8925,
         "lon":-126.677,
@@ -1683,29 +1352,18 @@
             "queryPid":null
         },
         "deviceId":32779,
-        "annotation":{
-            "annotationId":15289500,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2024-08-22T17:55:16.002Z",
-            "endDate":"2024-08-22T17:55:16.002Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2024-08-22T17:55:16.002Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":32699,
-            "resourceName":"Earthquake Early Warning System Aggregator 42 (32699)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=32779&resourceFilter.resource.name=Nanometrics+Titan+%28S%2FN+001097%29+%2832779%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "54":{
         "locationCode":"TAYR",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001672",
-        "begin":"2021-12-02T23:30:00.000Z",
+        "begin":"2021-12-02",
         "end":null,
         "lat":49.294836,
         "lon":-125.299886,
@@ -1718,29 +1376,18 @@
             "queryPid":null
         },
         "deviceId":66860,
-        "annotation":{
-            "annotationId":9929690,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2022-03-12T00:08:24.033Z",
-            "endDate":"2022-03-12T00:08:24.033Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2022-03-12T00:08:24.033Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":66860,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001672) (66860)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=66860&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001672%29+%2866860%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "55":{
         "locationCode":"TELC",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001544",
-        "begin":"2022-03-22T00:00:00.000Z",
+        "begin":"2022-03-22",
         "end":null,
         "lat":50.545933,
         "lon":-126.832395,
@@ -1753,29 +1400,18 @@
             "queryPid":null
         },
         "deviceId":66800,
-        "annotation":{
-            "annotationId":19211600,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-11T20:12:56.927Z",
-            "endDate":"2025-12-11T20:12:56.927Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-11T20:12:56.927Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":66800,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001544) (66800)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=66800&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001544%29+%2866800%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "56":{
         "locationCode":"UCLU",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000643",
-        "begin":"2018-03-22T00:00:01.000Z",
+        "begin":"2018-03-22",
         "end":null,
         "lat":48.92457,
         "lon":-125.54198,
@@ -1788,29 +1424,18 @@
             "queryPid":null
         },
         "deviceId":24070,
-        "annotation":{
-            "annotationId":19211800,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-11T20:19:37.974Z",
-            "endDate":"2025-12-11T20:19:37.974Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-11T20:19:37.974Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":24070,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000643) (24070)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24070&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000643%29+%2824070%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "57":{
         "locationCode":"VICP",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000839",
-        "begin":"2018-09-26T00:00:00.000Z",
+        "begin":"2018-09-26",
         "end":null,
         "lat":50.00632,
         "lon":-126.10854,
@@ -1823,29 +1448,30 @@
             "queryPid":null
         },
         "deviceId":24312,
+        "status":"red",
+        "notes":[
+            {
+                "id":19276500,
+                "level":"red",
+                "label":"Compromised",
+                "text":"Site offline",
+                "start":"2024-11-19",
+                "own":true
+            }
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24312&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000839%29+%2824312%29&resourceFilter.includeTopology=true",
         "annotation":{
-            "annotationId":18094100,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2025-09-18T22:03:34.788Z",
-            "endDate":"2025-09-18T22:03:34.788Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2025-09-18T22:03:34.788Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":24312,
-            "resourceName":"Nanometrics Titan SMA (S\/N 000839) (24312)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
+            "annotationId":19276500,
+            "annotationSummary":"Site offline",
+            "startDate":"2024-11-19",
+            "resourceName":"Nanometrics Titan SMA (S\/N 000839)"
         }
     },
     "58":{
         "locationCode":"WINH",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001572",
-        "begin":"2022-06-01T00:29:00.000Z",
+        "begin":"2022-06-01",
         "end":null,
         "lat":50.52703,
         "lon":-128.01686,
@@ -1858,29 +1484,18 @@
             "queryPid":null
         },
         "deviceId":66960,
-        "annotation":{
-            "annotationId":19211400,
-            "annotationSource":"DMAS",
-            "annotationSummary":"SYS-19589 (Start Command)",
-            "createdBy":47560,
-            "startDate":"2025-12-11T20:04:56.921Z",
-            "endDate":"2025-12-11T20:04:56.921Z",
-            "flagged":false,
-            "modifiedBy":47560,
-            "modifiedDate":"2025-12-11T20:04:56.921Z",
-            "modifyByName":"Erkan Ersan",
-            "published":true,
-            "resourceId":66960,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001572) (66960)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=66960&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001572%29+%2866960%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "59":{
         "locationCode":"WOSB",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001677",
-        "begin":"2026-03-31T16:30:00.000Z",
+        "begin":"2026-03-31",
         "end":null,
         "lat":50.213376,
         "lon":-126.602131,
@@ -1893,29 +1508,18 @@
             "queryPid":null
         },
         "deviceId":68380,
-        "annotation":{
-            "annotationId":19717800,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":110080,
-            "startDate":"2026-05-20T18:24:01.303Z",
-            "endDate":"2026-05-20T18:24:01.303Z",
-            "flagged":false,
-            "modifiedBy":110080,
-            "modifiedDate":"2026-05-20T18:24:01.303Z",
-            "modifyByName":"Sullivan Mair",
-            "published":true,
-            "resourceId":68380,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001677) (68380)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=68380&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001677%29+%2868380%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "60":{
         "locationCode":"YWPT",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA001701",
-        "begin":"2024-05-02T00:00:00.000Z",
+        "begin":"2024-05-02",
         "end":null,
         "lat":49.046248,
         "lon":-123.756308,
@@ -1928,29 +1532,18 @@
             "queryPid":null
         },
         "deviceId":68480,
-        "annotation":{
-            "annotationId":19218800,
-            "annotationSource":"DMAS",
-            "annotationSummary":". (Start Command)",
-            "createdBy":22915,
-            "startDate":"2025-12-16T17:59:34.850Z",
-            "endDate":"2025-12-16T17:59:34.850Z",
-            "flagged":false,
-            "modifiedBy":22915,
-            "modifiedDate":"2025-12-16T17:59:34.850Z",
-            "modifyByName":"Seann Wagner",
-            "published":true,
-            "resourceId":68480,
-            "resourceName":"Nanometrics Titan SMA (S\/N 001701) (68480)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=68480&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+001701%29+%2868480%29&resourceFilter.includeTopology=true",
+        "annotation":null
     },
     "61":{
         "locationCode":"ZEBA.W3",
         "deviceCategoryCode":"ACCELEROMETER",
         "deviceCode":"NANOMETRICSTITANSMA000843",
-        "begin":"2018-11-20T00:00:00.000Z",
+        "begin":"2018-11-20",
         "end":null,
         "lat":49.98961,
         "lon":-126.85058,
@@ -1963,22 +1556,11 @@
             "queryPid":null
         },
         "deviceId":24316,
-        "annotation":{
-            "annotationId":20488700,
-            "annotationSource":"DMAS",
-            "annotationSummary":"Set JVM Id to 72",
-            "createdBy":88490,
-            "startDate":"2026-11-04T21:15:13.492Z",
-            "endDate":"2026-11-04T21:15:13.492Z",
-            "flagged":false,
-            "modifiedBy":88490,
-            "modifiedDate":"2026-11-04T21:15:13.492Z",
-            "modifyByName":"Richard Burdick",
-            "published":true,
-            "resourceId":29099,
-            "resourceName":"Earthquake Early Warning System Aggregator 31 (29099)",
-            "resourceTypeId":2,
-            "resourceTypeName":"Device"
-        }
+        "status":"green",
+        "notes":[
+
+        ],
+        "annotationUrl":"https:\/\/data.oceannetworks.ca\/AnnotationsV2?sourceFilter=3&sourceFilter=5&resourceFilter.resourceTypeId=2&resourceFilter.resource.id=24316&resourceFilter.resource.name=Nanometrics+Titan+SMA+%28S%2FN+000843%29+%2824316%29&resourceFilter.includeTopology=true",
+        "annotation":null
     }
 }
